@@ -1,315 +1,323 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 
 <head>
 
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>دليل جمعية البر بوادي حلي</title>
+<title>دليل المستفيد | جمعية البر الأهلية بوادي حلي</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <link rel="stylesheet" href="style.css">
 
 </head>
 
-
 <body>
-
 
 <header>
 
-<img src="https://cdn.imagetourls.com/uploads/tyImg/MAPiYt4E.jpg"
-alt="شعار جمعية البر الأهلية بوادي حلي"
-class="logo">
+<div class="container">
 
+<a href="index.html" class="logo">
 
-<h1>
-دليل جمعية البر بوادي حلي
-</h1>
+<i class="fa-solid fa-hand-holding-heart"></i>
 
-
-<p>
-نحو مجتمع متكافل وخدمات اجتماعية وتنموية مستدامة
-</p>
-
-
-</header>
-
-
-
-
-<nav>
-
-<a href="index.html">
-الرئيسية
-</a>
-
-
-<a href="about.html">
-عن الجمعية
-</a>
-
-
-<a href="services.html">
-الخدمات
-</a>
-
-
-<a href="news.html">
-الأخبار
-</a>
-
-
-<a href="beneficiaries.html">
-الفئات المستفيدة
-</a>
-
-
-<a href="documents.html">
-المستندات
-</a>
-
-
-<a href="eligibility.html">
-حاسبة الاستفادة
-</a>
-
-
-<a href="faq.html">
-الأسئلة الشائعة
-</a>
-
-
-<a href="contact.html">
-تواصل معنا
-</a>
-
-
-</nav>
-
-
-
-
-
-
-<section class="hero">
-
-
-<img src="https://cdn.imagetourls.com/uploads/tyImg/jL6vCE75.png"
-
-alt="بانر جمعية البر الأهلية بوادي حلي"
-
-class="banner">
-
-
-</section>
-
-
-
-
-
-
-
-<section class="card">
-
-
-<h2>
-مرحباً بكم في جمعية البر بوادي حلي
-</h2>
-
-
-<p>
-جمعية البر الأهلية بوادي حلي جمعية غير ربحية تقدم خدمات اجتماعية وتوعوية تهدف إلى دعم الأسر المستفيدة وتعزيز التكافل الاجتماعي وخدمة المجتمع في نطاق حلي.
-</p>
-
-
-
-<a href="https://www.bir-haly.org.sa/"
-target="_blank"
-class="button">
-
-زيارة الموقع الرسمي للجمعية
+<span>دليل المستفيد</span>
 
 </a>
 
+<div class="search-box">
 
-</section>
+<input type="text" id="searchInput" placeholder="ابحث عن خدمة أو مستند...">
 
+<button onclick="searchSite()">
 
-
-
-
-
-
-<section class="card">
-
-
-<h2>
-كيفية الاستفادة من الموقع
-</h2>
-
-
-<ul>
-
-
-<li>
-التعرف على خدمات وبرامج الجمعية.
-</li>
-
-
-<li>
-معرفة الفئات المستفيدة وشروط الاستفادة.
-</li>
-
-
-<li>
-الاطلاع على المستندات المطلوبة وطريقة استخراجها.
-</li>
-
-
-<li>
-متابعة أخبار الجمعية.
-</li>
-
-
-<li>
-استخدام حاسبة الاستفادة المبدئية.
-</li>
-
-
-<li>
-التواصل مع الجمعية بسهولة.
-</li>
-
-
-</ul>
-
-
-</section>
-<section class="stats">
-
-
-<div class="stat-box">
-
-<h2>
-الخدمات
-</h2>
-
-<p>
-برامج ومساعدات اجتماعية متنوعة
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="stat-box">
-
-<h2>
-الفئات
-</h2>
-
-<p>
-تصنيفات متعددة للمستفيدين
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="stat-box">
-
-<h2>
-الحاسبة
-</h2>
-
-<p>
-أداة مساعدة لمعرفة الفئة المحتملة
-</p>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-
-<button id="topBtn" onclick="topFunction()">
-
-↑
+<i class="fa-solid fa-magnifying-glass"></i>
 
 </button>
 
+</div>
 
+<div class="menu-toggle">
 
-
-
-
-
-<footer>
-
-
-<p>
-© 2026 جمعية البر الأهلية بوادي حلي - جميع الحقوق محفوظة
-</p>
-
-
-<p>
-دليل إلكتروني لخدمات الجمعية
-</p>
-
-
-
-
-<div class="social-links">
-
-
-<a href="https://twitter.com/BRHALY1423"
-target="_blank">
-X
-</a>
-
-
-
-<a href="https://www.instagram.com/BRHALY1423"
-target="_blank">
-Instagram
-</a>
-
-
-
-<a href="https://www.facebook.com/BRHALY1423"
-target="_blank">
-Facebook
-</a>
-
-
+<i class="fa-solid fa-bars"></i>
 
 </div>
 
+<nav>
+
+<ul>
+
+<li><a href="index.html" class="active">الرئيسية</a></li>
+
+<li><a href="about.html">عن الجمعية</a></li>
+
+<li><a href="services.html">الخدمات</a></li>
+
+<li><a href="beneficiaries.html">الفئات المستفيدة</a></li>
+
+<li><a href="documents.html">المستندات</a></li>
+
+<li><a href="eligibility.html">حاسبة الاستحقاق</a></li>
+
+<li><a href="faq.html">الأسئلة الشائعة</a></li>
+
+<li><a href="contact.html">تواصل معنا</a></li>
+
+</ul>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-text">
+
+<span class="welcome">
+
+أهلاً بكم
+
+</span>
+
+<h1>
+
+دليل المستفيد من خدمات جمعية البر الأهلية بوادي حلي
+
+</h1>
+
+<p>
+
+منصة إلكترونية تساعد المستفيد على التعرف على خدمات الجمعية، شروط الاستحقاق، المستندات المطلوبة، والإجابة على الأسئلة الشائعة بطريقة سهلة وسريعة.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="services.html" class="btn">
+
+استعراض الخدمات
+
+</a>
+
+<a href="eligibility.html" class="btn-outline">
+
+حاسبة الاستحقاق
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-icon">
+
+<div class="hero-circle">
+
+<div class="circle-1"></div>
+
+<div class="circle-2"></div>
+
+<div class="circle-3"></div>
+
+<i class="fa-solid fa-hand-holding-heart"></i>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- الإحصائيات -->
+
+<section class="statistics-section">
+
+<div class="container">
+
+<h2 class="section-title">إحصائيات الجمعية</h2>
+
+<p class="section-subtitle">
+
+نفخر بخدمة المجتمع وتقديم الدعم للمستفيدين بكل شفافية واحترافية.
+
+</p>
+
+<div class="statistics-grid">
+
+<div class="stat-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h2 class="counter" data-target="5000">5000</h2>
+
+<p>مستفيد</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-hand-holding-heart"></i>
+
+<h2 class="counter" data-target="35">35</h2>
+
+<p>خدمة</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-file-circle-check"></i>
+
+<h2 class="counter" data-target="120">120</h2>
+
+<p>طلب مكتمل</p>
+
+</div>
+
+<div class="stat-card">
+
+<i class="fa-solid fa-star"></i>
+
+<h2 class="counter" data-target="98">98</h2>
+
+<p>% نسبة رضا المستفيدين</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- الخدمات -->
+
+<section class="services-section">
+
+<div class="container">
+
+<h2 class="section-title">أبرز الخدمات</h2>
+
+<p class="section-subtitle">
+
+تعرف على أبرز الخدمات التي تقدمها جمعية البر الأهلية بوادي حلي للمستفيدين.
+
+</p>
+
+<div class="features-grid">
+
+<div class="feature-card">
+
+<div class="card-image">
+
+<i class="fa-solid fa-money-bill-wave"></i>
+
+</div>
+
+<h3>المساعدات المالية</h3>
+
+<p>تقديم دعم مالي للأسر المستحقة وفق الضوابط المعتمدة.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="card-image">
+
+<i class="fa-solid fa-box-open"></i>
+
+</div>
+
+<h3>المساعدات العينية</h3>
+
+<p>توفير السلال الغذائية والكسوة والأثاث والأجهزة حسب الاحتياج.</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="card-image">
+
+<i class="fa-solid fa-graduation-cap"></i>
+
+</div>
+
+<h3>دعم التعليم</h3>
+
+<p>دعم الطلاب والطالبات المستحقين لاستكمال مسيرتهم التعليمية.</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- الفوتر -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-content">
+<div>
+
+<h3>دليل المستفيد</h3>
+
+<p>
+
+منصة إلكترونية تسهل الوصول إلى خدمات جمعية البر الأهلية بوادي حلي.
+
+</p>
+
+</div>
+
+<div>
+
+<h3>تواصل معنا</h3>
+
+<div class="footer-social">
+
+<a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+<a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+<a href="#"><i class="fa-solid fa-envelope"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="year"></span> جميع الحقوق محفوظة | جمعية البر الأهلية بوادي حلي
+
+</p>
+
+</div>
 
 </footer>
 
-
-
-
-
-
 <script src="script.js"></script>
-
 
 </body>
 

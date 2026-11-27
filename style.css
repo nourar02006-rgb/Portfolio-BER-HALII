@@ -1,276 +1,849 @@
+/*==================================================
+            RESET
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap');
+
 *{
+margin:0;
+padding:0;
 box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
 }
 
 body{
 
-margin:0;
-font-family:Tahoma, Arial, sans-serif;
-background:#f5f7f6;
-color:#333;
+background:#f8f5ef;
+
+color:#444;
+
+overflow-x:hidden;
+
+line-height:1.8;
 
 }
 
+img{
 
-/* الشعار والهيدر */
+max-width:100%;
+
+display:block;
+
+}
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+ul{
+
+list-style:none;
+
+}
+
+.container{
+
+width:90%;
+
+max-width:1400px;
+
+margin:auto;
+
+}
+
+/*==================================================
+            HEADER
+==================================================*/
 
 header{
 
-background:white;
-text-align:center;
-padding:25px;
+position:fixed;
+
+top:0;
+
+right:0;
+
+left:0;
+
+padding:18px 0;
+
+background:rgba(255,255,255,.95);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+z-index:999;
+
+transition:.35s;
 
 }
 
+header.scroll{
+
+padding:12px 0;
+
+background:#fff;
+
+}
+
+header .container{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:20px;
+
+}
+
+/*==================================================
+            LOGO
+==================================================*/
 
 .logo{
 
-width:120px;
-height:auto;
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:28px;
+
+font-weight:800;
+
+color:#8d6939;
+
+}
+
+.logo i{
+
+font-size:34px;
+
+color:#b58b49;
+
+}
+
+/*==================================================
+            NAVBAR
+==================================================*/
+
+nav ul{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+nav ul li a{
+
+padding:12px 18px;
+
+border-radius:40px;
+
+font-size:16px;
+
+font-weight:700;
+
+transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+background:#efe3cf;
+
+color:#8d6939;
+
+}
+
+nav ul li a.active{
+
+background:#b58b49;
+
+color:#fff;
+
+}
+
+/*==================================================
+            HERO
+==================================================*/
+
+.hero{
+
+padding:180px 0 110px;
+
+background:linear-gradient(135deg,#faf8f4,#efe4d3);
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:420px;
+
+height:420px;
+
+background:#eadfcf;
+
+border-radius:50%;
+
+top:-180px;
+
+left:-120px;
+
+opacity:.45;
+
+}
+
+.hero::after{
+
+content:"";
+
+position:absolute;
+
+width:300px;
+
+height:300px;
+
+background:#e6d8c3;
+
+border-radius:50%;
+
+bottom:-120px;
+
+right:-90px;
+
+opacity:.45;
+
+}
+
+.hero .container{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+align-items:center;
+
+gap:60px;
+
+}
+
+.hero-text h1{
+
+font-size:56px;
+
+font-weight:800;
+
+line-height:1.4;
+
+color:#6e532e;
+
+margin-bottom:25px;
+
+}
+
+.hero-text p{
+
+font-size:19px;
+
+color:#666;
+
+line-height:2;
+
+margin-bottom:35px;
+
+}
+
+.welcome{
+
+display:inline-block;
+
+padding:10px 22px;
+
+background:#fff;
+
+border-radius:50px;
+
+font-weight:700;
+
+color:#8d6939;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+margin-bottom:25px;
+
+}
+/*==================================================
+            BUTTONS
+==================================================*/
+
+.hero-buttons{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+margin-top:35px;
+
+}
+
+.btn,
+.btn-outline{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+padding:16px 34px;
+
+border-radius:50px;
+
+font-size:17px;
+
+font-weight:700;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.btn{
+
+background:linear-gradient(135deg,#b58b49,#8d6939);
+
+color:#fff;
+
+box-shadow:0 12px 30px rgba(181,139,73,.25);
+
+}
+
+.btn:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 20px 40px rgba(181,139,73,.35);
+
+}
+
+.btn-outline{
+
+background:#fff;
+
+border:2px solid #b58b49;
+
+color:#8d6939;
+
+}
+
+.btn-outline:hover{
+
+background:#b58b49;
+
+color:#fff;
+
+transform:translateY(-6px);
+
+}
+
+/*==================================================
+            SEARCH
+==================================================*/
+
+.search-box{
+
+display:flex;
+
+align-items:center;
+
+width:340px;
+
+height:55px;
+
+background:#fff;
+
+border-radius:50px;
+
+overflow:hidden;
+
+border:2px solid #ece3d4;
+
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+}
+
+.search-box input{
+
+flex:1;
+
+height:100%;
+
+border:none;
+
+outline:none;
+
+background:none;
+
+padding:0 20px;
+font-size:15px;
+
+}
+
+.search-box button{
+
+width:60px;
+
+height:100%;
+
+border:none;
+
+background:#b58b49;
+
+color:#fff;
+
+cursor:pointer;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.search-box button:hover{
+
+background:#8d6939;
+
+}
+
+/*==================================================
+            HERO ICON
+==================================================*/
+
+.hero-icon{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.hero-circle{
+
+position:relative;
+
+width:420px;
+
+height:420px;
+
+border-radius:50%;
+
+background:linear-gradient(135deg,#d8c19a,#b58b49);
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+box-shadow:0 25px 60px rgba(181,139,73,.30);
+
+animation:float 5s ease-in-out infinite;
+
+}
+
+.hero-circle i{
+
+font-size:140px;
+
+color:#fff;
+
+z-index:2;
+
+}
+
+.circle-1,
+.circle-2,
+.circle-3{
+
+position:absolute;
+
+border-radius:50%;
+
+border:2px solid rgba(255,255,255,.30);
+
+}
+
+.circle-1{
+
+width:360px;
+
+height:360px;
+
+}
+
+.circle-2{
+
+width:300px;
+
+height:300px;
+
+}
+
+.circle-3{
+
+width:240px;
+
+height:240px;
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+}
+/*==================================================
+            SECTION TITLE
+==================================================*/
+
+.section-title{
+
+text-align:center;
+
+font-size:42px;
+
+font-weight:800;
+
+color:#6f542f;
+
 margin-bottom:15px;
 
 }
 
+.section-subtitle{
 
+max-width:750px;
 
-header h1{
+margin:0 auto 60px;
 
-color:#00796b;
-font-size:32px;
-
-}
-
-
-header p{
+text-align:center;
 
 font-size:18px;
 
+color:#777;
+
+line-height:2;
+
 }
 
+/*==================================================
+            STATISTICS
+==================================================*/
 
+.statistics-section{
 
+padding:90px 0;
 
+}
 
-/* القائمة */
+.statistics-grid{
 
-nav{
+display:grid;
 
-background:#00796b;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+.stat-card{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:24px;
+
+text-align:center;
+
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.stat-card i{
+
+font-size:42px;
+
+color:#b58b49;
+
+margin-bottom:18px;
+
+}
+
+.stat-card h2{
+
+font-size:42px;
+
+color:#6f542f;
+
+margin-bottom:10px;
+
+font-weight:800;
+
+}
+
+.stat-card p{
+
+color:#666;
+
+font-size:17px;
+
+}
+
+/*==================================================
+            FEATURES
+==================================================*/
+
+.services-section,
+.features-section{
+
+padding:90px 0;
+
+}
+
+.features-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+margin-top:50px;
+
+}
+
+.feature-card{
+
+background:#fff;
+
+border-radius:24px;
+
+padding:35px;
+
+text-align:center;
+
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+border:1px solid #eee6d8;
+
+}
+
+.feature-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 22px 45px rgba(0,0,0,.12);
+
+}
+
+.card-image{
+
+width:90px;
+
+height:90px;
+
+margin:0 auto 25px;
+
+border-radius:22px;
+
+background:#f5eee4;
+
 display:flex;
+
+align-items:center;
+
 justify-content:center;
-flex-wrap:wrap;
-gap:10px;
-padding:15px;
+
+transition:.35s;
 
 }
 
+.card-image i{
 
+font-size:40px;
 
-nav a{
+color:#b58b49;
 
-color:white;
-text-decoration:none;
-padding:10px 18px;
-border-radius:25px;
+}
+
+.feature-card:hover .card-image{
+
+background:#b58b49;
+
+}
+
+.feature-card:hover .card-image i{
+
+color:#fff;
+
+}
+
+.feature-card h3{
+
+font-size:24px;
+
+color:#6f542f;
+
+margin-bottom:15px;
+
+}
+
+.feature-card p{
+
+font-size:17px;
+
+color:#666;
+
+line-height:2;
+
+margin-bottom:25px;
+
+}
+/*==================================================
+                FOOTER
+==================================================*/
+
+footer{
+
+background:#6f542f;
+
+color:#fff;
+
+padding:70px 0 30px;
+
+margin-top:80px;
+
+}
+
+.footer-content{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:40px;
+
+margin-bottom:40px;
+
+}
+
+.footer-content h3{
+
+font-size:24px;
+
+margin-bottom:20px;
+
+}
+
+.footer-content p{
+
+line-height:2;
+
+color:#f3f3f3;
+
+}
+
+.footer-content ul{
+
+padding:0;
+
+}
+
+.footer-content ul li{
+
+margin-bottom:12px;
+
+}
+
+.footer-content ul li a{
+
+color:#fff;
+
 transition:.3s;
 
 }
 
+.footer-content ul li a:hover{
 
+color:#e7d2a8;
 
-nav a:hover{
-
-background:white;
-color:#00796b;
-
-}
-
-
-
-
-
-/* البانر */
-
-.hero{
-
-width:90%;
-margin:25px auto;
+padding-right:6px;
 
 }
 
-
-
-.banner{
-
-width:100%;
-height:auto;
-max-height:450px;
-object-fit:contain;
-border-radius:20px;
-
-}
-
-
-
-
-
-/* البطاقات */
-
-.card{
-
-background:white;
-width:90%;
-margin:25px auto;
-padding:30px;
-border-radius:20px;
-
-box-shadow:
-0 8px 20px rgba(0,0,0,.1);
-
-}
-
-
-
-.card h2{
-
-color:#00796b;
-text-align:center;
-
-}
-
-
-
-
-
-/* أزرار */
-
-.button{
-
-display:inline-block;
-background:#009688;
-color:white;
-
-padding:12px 25px;
-
-border-radius:30px;
-
-text-decoration:none;
-
-margin-top:15px;
-
-box-shadow:
-0 5px 15px rgba(0,150,136,.4);
-
-transition:.3s;
-
-}
-
-
-
-.button:hover{
-
-transform:translateY(-5px);
-
-background:#00695c;
-
-}
-
-
-
-
-
-/* البطاقات الداخلية */
-
-.cards{
+.footer-social{
 
 display:flex;
-gap:20px;
-flex-wrap:wrap;
-justify-content:center;
 
-}
+gap:15px;
 
+margin-top:20px;
 
 
-.service-box{
-
-background:#fafafa;
-
-padding:25px;
-
-width:250px;
-
-border-radius:15px;
-
-text-align:center;
-
-box-shadow:
-0 5px 15px rgba(0,0,0,.08);
-
-transition:.3s;
-
-}
-
-
-
-.service-box:hover{
-
-transform:translateY(-8px);
-
-}
-
-
-
-
-
-/* الاحصائيات */
-
-.stats{
-
-display:flex;
-justify-content:center;
-gap:20px;
-flex-wrap:wrap;
-
-}
-
-
-
-.stat-box{
-
-background:#00796b;
-
-color:white;
-
-padding:25px;
-
-width:250px;
-
-border-radius:20px;
-
-text-align:center;
-
-}
-
-
-
-
-
-/* زر العودة للأعلى */
-
-#topBtn{
-
-position:fixed;
-
-bottom:25px;
-
-left:25px;
-
-background:#009688;
-
-color:white;
-
-border:none;
+ a{
 
 width:45px;
 
@@ -278,90 +851,365 @@ height:45px;
 
 border-radius:50%;
 
-font-size:25px;
+background:rgba(255,255,255,.12);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:18px;
+
+transition:.3s;
+
+}
+
+.footer-social a:hover{
+
+background:#b58b49;
+
+transform:translateY(-5px);
+
+}
+
+footer hr{
+
+border:none;
+
+height:1px;
+
+background:rgba(255,255,255,.15);
+
+margin:25px 0;
+
+}
+
+.copyright{
+
+text-align:center;
+
+font-size:15px;
+
+color:#f0f0f0;
+
+}
+
+/*==================================================
+            MOBILE
+==================================================*/
+
+.menu-toggle{
+
+display:none;
+
+font-size:30px;
 
 cursor:pointer;
 
-}
-
-
-
-
-/* الفوتر */
-
-footer{
-
-background:#222;
-
-color:white;
-
-text-align:center;
-
-padding:25px;
-
-margin-top:40px;
+color:#8d6939;
 
 }
 
+@media(max-width:991px){
 
+.hero .container{
 
+grid-template-columns:1fr;
 
-.social-links a{
-
-color:white;
-
-text-decoration:none;
-
-margin:10px;
-
-}
-
-
-
-
-
-/* الجوال */
-
-@media(max-width:700px){
-
-
-header h1{
-
-font-size:24px;
-
-}
-
-
-
-nav a{
-
-width:90%;
 text-align:center;
 
 }
 
+.hero-text h1{
 
-
-.card{
-
-width:95%;
+font-size:40px;
 
 }
 
-
-.banner{
-
-max-height:none;
-
-}
-
-
-.service-box{
+.search-box{
 
 width:100%;
 
+max-width:320px;
+
+margin:auto;
+
 }
 
+nav{
 
+display:none;
+
+}
+
+nav.show{
+
+display:block;
+
+width:100%;
+
+margin-top:20px;
+
+}
+
+nav ul{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.menu-toggle{
+
+display:block;
+
+}
+
+.hero-circle{
+
+width:320px;
+
+height:320px;
+
+}
+
+.hero-circle i{
+
+font-size:100px;
+
+}
+
+}
+
+/*==================================================
+            SEARCH RESULTS
+==================================================*/
+
+.search-results{
+
+position:absolute;
+
+top:100%;
+
+right:0;
+
+left:0;
+
+background:#fff;
+
+border-radius:15px;
+
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+display:none;
+
+overflow:hidden;
+
+z-index:999;
+
+}
+
+.search-item{
+
+padding:15px 20px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.search-item:hover{
+
+background:#f4ede2;
+
+color:#8d6939;
+
+}
+/*==================================================
+            ANIMATIONS
+==================================================*/
+
+.feature-card,
+.stat-card,
+.hero-text,
+.hero-icon{
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:all .8s ease;
+
+}
+
+.show{
+
+opacity:1 !important;
+
+transform:translateY(0) !important;
+
+}
+
+/*==================================================
+            BACK TO TOP
+==================================================*/
+
+.top-btn{
+
+position:fixed;
+
+left:25px;
+
+bottom:25px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#b58b49;
+
+color:#fff;
+
+font-size:20px;
+
+cursor:pointer;
+
+opacity:0;
+
+visibility:hidden;
+
+transition:.35s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+z-index:999;
+
+}
+
+.show-top{
+
+opacity:1;
+
+visibility:visible;
+
+}
+
+.top-btn:hover{
+
+transform:translateY(-6px);
+
+background:#8d6939;
+
+}
+
+/*==================================================
+            RIPPLE EFFECT
+==================================================*/
+
+.btn,
+.btn-outline{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.ripple{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.45);
+
+transform:scale(0);
+
+animation:ripple .6s linear;
+
+pointer-events:none;
+
+}
+
+@keyframes ripple{
+
+to{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+
+}
+
+/*==================================================
+            SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#f2ede6;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#b58b49;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#8d6939;
+
+}
+
+/*==================================================
+            SELECTION
+==================================================*/
+
+::selection{
+
+background:#b58b49;
+
+color:#fff;
+
+}
+
+/*==================================================
+            LOADER
+==================================================*/
+
+body{
+
+transition:opacity .4s ease;
+
+}
+
+body.loaded{
+
+opacity:1;
+
+}
+
+body:not(.loaded){
+
+opacity:.98;
 
 }

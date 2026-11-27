@@ -6,275 +6,323 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>خدمات الجمعية</title>
+<title>الخدمات | دليل المستفيد</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
 <link rel="stylesheet" href="style.css">
 
 </head>
 
-
 <body>
-
 
 <header>
 
-<h1>خدمات جمعية البر بوادي حلي</h1>
+<div class="container">
 
-<p>
-البرامج والمساعدات المقدمة للمستفيدين
-</p>
+<a href="index.html" class="logo">
 
-</header>
+<i class="fa-solid fa-hand-holding-heart"></i>
 
+<span>دليل المستفيد</span>
 
+</a>
+
+<div class="search-box">
+
+<input type="text" id="searchInput" placeholder="ابحث عن خدمة...">
+
+<button onclick="searchSite()">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+</button>
+
+</div>
+
+<div class="menu-toggle">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
 
 <nav>
 
-<a href="index.html">الرئيسية</a>
+<ul>
 
-<a href="about.html">عن الجمعية</a>
+<li><a href="index.html">الرئيسية</a></li>
 
-<a href="services.html">الخدمات</a>
+<li><a href="about.html">عن الجمعية</a></li>
 
-<a href="beneficiaries.html">الفئات المستفيدة</a>
+<li><a href="services.html" class="active">الخدمات</a></li>
 
-<a href="documents.html">المستندات</a>
+<li><a href="beneficiaries.html">الفئات المستفيدة</a></li>
 
-<a href="faq.html">الأسئلة الشائعة</a>
+<li><a href="documents.html">المستندات</a></li>
 
-<a href="contact.html">تواصل معنا</a>
+<li><a href="eligibility.html">حاسبة الاستحقاق</a></li>
+
+<li><a href="faq.html">الأسئلة الشائعة</a></li>
+
+<li><a href="contact.html">تواصل معنا</a></li>
+
+</ul>
 
 </nav>
 
+</div>
 
+</header>
 
+<section class="hero">
 
+<div class="container">
 
+<div class="hero-text">
 
+<span class="welcome">
 
-<section class="card">
-
-<h2>
 خدمات الجمعية
-</h2>
 
+</span>
 
+<h1>
 
-<div class="cards">
+الخدمات المقدمة للمستفيدين
 
-
-
-<div class="service-box">
-
-<h3>المساعدات الغذائية</h3>
+</h1>
 
 <p>
-توفير السلال الغذائية للأسر المستفيدة حسب تصنيف الفئة وعدد أفراد الأسرة.
+
+تقدم جمعية البر الأهلية بوادي حلي مجموعة متنوعة من الخدمات الاجتماعية والتنموية التي تهدف إلى دعم الأسر المستحقة وتحسين جودة حياتهم.
+
 </p>
 
 </div>
 
+<div class="hero-icon">
 
+<div class="hero-circle">
 
+<div class="circle-1"></div>
 
-<div class="service-box">
+<div class="circle-2"></div>
+
+<div class="circle-3"></div>
+
+<i class="fa-solid fa-hand-holding-medical"></i>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- الخدمات -->
+
+<section class="services-section">
+
+<div class="container">
+
+<h2 class="section-title">جميع خدمات الجمعية</h2>
+
+<p class="section-subtitle">
+
+اختر الخدمة التي ترغب بالتعرف عليها، وستجد نبذة مختصرة عنها.
+
+</p>
+
+<div class="features-grid">
+
+<div class="feature-card">
+
+<div class="card-image">
+<i class="fa-solid fa-money-bill-wave"></i>
+</div>
 
 <h3>المساعدات المالية</h3>
 
 <p>
-تقديم الدعم المالي للحالات المستحقة وفق ضوابط الجمعية.
+دعم مالي للأسر المستحقة وفق الضوابط واللوائح المعتمدة.
 </p>
+
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
+<div class="feature-card">
 
+<div class="card-image">
+<i class="fa-solid fa-box-open"></i>
+</div>
 
-
-
-<div class="service-box">
-
-<h3>الحالات الطارئة</h3>
+<h3>المساعدات العينية</h3>
 
 <p>
-مساعدة الحالات الطارئة مثل المطالبات المالية أو الأضرار المنزلية
-وفق الإجراءات المعتمدة.
+تقديم السلال الغذائية والكسوة والأثاث والأجهزة المنزلية.
 </p>
+
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
+<div class="feature-card">
 
+<div class="card-image">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
 
-
-
-<div class="service-box">
-
-<h3>إعانة الدراسة</h3>
+<h3>دعم التعليم</h3>
 
 <p>
-دعم أبناء المستفيدين في الرسوم الدراسية بنسبة تصل إلى 75%
-وبحد أقصى 5000 ريال سنوياً.
+تقديم الدعم للطلاب والطالبات المستحقين لاستكمال تعليمهم.
 </p>
+
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
+<div class="feature-card">
 
+<div class="card-image">
+<i class="fa-solid fa-house"></i>
+</div>
 
-
-
-<div class="service-box">
-
-<h3>التأهيل والتمكين</h3>
+<h3>ترميم المنازل</h3>
 
 <p>
-دعم الأسر المنتجة ومساعدتها على تحسين مصدر الدخل،
-مثل دعم البسطات أو إيجار المحلات حسب الضوابط.
+المساهمة في ترميم وتأهيل منازل الأسر المحتاجة.
 </p>
+
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
+<div class="feature-card">
 
+<div class="card-image">
+<i class="fa-solid fa-heart-pulse"></i>
+</div>
 
-
-
-<div class="service-box">
-
-<h3>إعانة الزواج</h3>
+<h3>الدعم الصحي</h3>
 
 <p>
-تقديم أجهزة كهربائية للزواج الأول للمستفيدين الذين تنطبق عليهم الشروط.
+المساعدة في العلاج وتوفير الاحتياجات الصحية للمستفيدين.
 </p>
+
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
+<div class="feature-card">
 
+<div class="card-image">
+<i class="fa-solid fa-hand-holding-heart"></i>
+</div>
 
-
-
-<div class="service-box">
-
-<h3>المراجعات الطبية</h3>
+<h3>برامج موسمية</h3>
 
 <p>
-مساعدة المستفيدين في المراجعات الطبية خارج المحافظة
-حسب الشروط المعتمدة.
+تنفيذ برامج رمضان والأضاحي وكسوة الشتاء وغيرها من المبادرات.
 </p>
 
-</div>
-
-
-
-
-
-<div class="service-box">
-
-<h3>الأجهزة الكهربائية والصيانة</h3>
-
-<p>
-يستحق المستفيد الأساسي جهازاً واحداً سنوياً،
-كما يمكن صيانة جهازين خلال العام حسب الضوابط.
-</p>
+<a href="documents.html" class="btn">
+عرض المتطلبات
+</a>
 
 </div>
 
-
-
 </div>
 
+</div>
 
 </section>
-
-
-
-
-
-
-
-<section class="card">
-
-<h2>
-تفاصيل الدعم
-</h2>
-
-
-<ul>
-
-<li>
-الحالات الطارئة: تعويض حسب نوع الحالة ونسبة الاستحقاق.
-</li>
-
-<li>
-إعانة الدراسة: تغطية 75% من الرسوم بحد أقصى 5000 ريال سنوياً.
-</li>
-
-<li>
-دعم الأسر المنتجة: المساهمة في التمكين وتحسين الدخل.
-</li>
-
-<li>
-المراجعات الطبية: دعم للمراجعات خارج المحافظة حسب الشروط.
-</li>
-
-</ul>
-
-
-</section>
-
-
-
-
-
-
-
-
-<section class="card">
-
-<h2>
-ملاحظات مهمة
-</h2>
-
-
-<ul>
-
-<li>
-يتم تحديد الاستحقاق بعد دراسة حالة المستفيد.
-</li>
-
-<li>
-قد تختلف الخدمات حسب توفر الدعم والأنظمة المعتمدة.
-</li>
-
-<li>
-يجب تجهيز المستندات المطلوبة قبل تقديم الطلب.
-</li>
-
-</ul>
-
-
-</section>
-
-
-
-
-
-
-
 <footer>
 
-<p>
-© 2026 جمعية البر بوادي حلي
-</p>
+<div class="container">
+
+<div class="footer-content">
+
+<div>
+
+<h3>دليل المستفيد</h3>
 
 <p>
-مشروع تطوير موقع إلكتروني لجمعية البر بوادي حلي
+
+منصة إلكترونية تسهل على المستفيد التعرف على خدمات جمعية البر الأهلية بوادي حلي وشروط الاستحقاق والمستندات المطلوبة.
+
 </p>
+
+</div>
+
+<div>
+<h3>روابط سريعة</h3>
+
+<ul>
+
+<li><a href="index.html">الرئيسية</a></li>
+
+<li><a href="about.html">عن الجمعية</a></li>
+
+<li><a href="documents.html">المستندات</a></li>
+
+<li><a href="contact.html">تواصل معنا</a></li>
+
+</ul>
+
+</div>
+
+<div>
+
+<h3>تابعنا</h3>
+
+<div class="footer-social">
+
+<a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+
+<a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+
+<a href="#"><i class="fa-solid fa-envelope"></i></a>
+
+</div>
+
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">
+
+© <span id="year"></span> جميع الحقوق محفوظة | جمعية البر الأهلية بوادي حلي
+
+</p>
+
+</div>
 
 </footer>
 
-
-
 <script src="script.js"></script>
-
 
 </body>
 
 </html>
+
