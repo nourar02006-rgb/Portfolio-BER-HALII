@@ -94,9 +94,9 @@ header .container {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 16px;
-    padding-top: 14px;
-    padding-bottom: 14px;
+    gap: 14px;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 .logo {
@@ -106,7 +106,7 @@ header .container {
     text-decoration: none;
     color: #5c3d2e;
     font-weight: 800;
-    font-size: 20px;
+    font-size: clamp(16px, 2vw, 20px);
     white-space: nowrap;
 }
 
@@ -127,8 +127,8 @@ header .container {
     border: 1px solid #dfd3c3;
     border-radius: 10px;
     padding: 4px 10px;
-    min-width: 220px;
-    max-width: 300px;
+    min-width: 180px;
+    max-width: 290px;
     flex: 1;
 }
 
@@ -150,6 +150,7 @@ header .container {
     border-radius: 8px;
     padding: 7px 11px;
     cursor: pointer;
+    flex-shrink: 0;
     transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
@@ -169,7 +170,8 @@ header .container {
     border-radius: 10px;
     box-shadow: 0 10px 24px rgba(62, 39, 35, 0.12);
     z-index: 1100;
-    overflow: hidden;
+    max-height: 260px;
+    overflow-y: auto;
 }
 
 .search-item {
@@ -191,11 +193,21 @@ header .container {
 
 .menu-toggle {
     display: none;
-    font-size: 22px;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    font-size: 20px;
     color: #5c3d2e;
+    background: rgba(109, 76, 61, 0.08);
     cursor: pointer;
-    padding: 6px;
-    transition: transform 0.3s ease;
+    flex-shrink: 0;
+    transition: transform 0.3s ease, background-color 0.25s ease;
+}
+
+.menu-toggle:hover {
+    background: rgba(109, 76, 61, 0.15);
 }
 
 .menu-toggle.active {
@@ -206,14 +218,13 @@ nav ul {
     list-style: none;
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     margin: 0;
     padding: 0;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
 }
-
 nav ul::-webkit-scrollbar {
     display: none;
 }
@@ -241,14 +252,14 @@ nav a.active {
 ==========================*/
 
 .hero {
-    padding: 70px 0 60px;
+    padding: 64px 0 56px;
 }
 
 .hero .container {
     display: grid;
     grid-template-columns: 1.3fr 0.7fr;
     align-items: center;
-    gap: 40px;
+    gap: 36px;
 }
 
 .welcome {
@@ -263,7 +274,7 @@ nav a.active {
 }
 
 .hero h1 {
-    font-size: clamp(28px, 3.8vw, 42px);
+    font-size: clamp(24px, 3.8vw, 42px);
     line-height: 1.35;
     margin: 0 0 16px;
     color: #3e2723;
@@ -271,24 +282,26 @@ nav a.active {
 }
 
 .hero p {
-    margin: 0 0 26px;
+    margin: 0 0 24px;
     color: #555;
-    font-size: 16px;
+    font-size: clamp(14px, 1.5vw, 16px);
 }
 
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 14px;
+    gap: 12px;
 }
 
 .btn {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
     background: #6d4c3d;
     color: #ffffff;
     font-weight: 700;
-    padding: 12px 24px;
+    padding: 12px 22px;
     border-radius: 10px;
     transition: background-color 0.25s ease, transform 0.25s ease;
 }
@@ -299,12 +312,14 @@ nav a.active {
 }
 
 .btn-outline {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     text-decoration: none;
     border: 2px solid #6d4c3d;
     color: #5c3d2e;
     font-weight: 700;
-    padding: 10px 22px;
+    padding: 10px 20px;
     border-radius: 10px;
     transition: background-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
 }
@@ -323,8 +338,8 @@ nav a.active {
 
 .hero-circle {
     position: relative;
-    width: 220px;
-    height: 220px;
+    width: 210px;
+    height: 210px;
     border-radius: 50%;
     background: rgba(109, 76, 61, 0.1);
     display: flex;
@@ -347,7 +362,7 @@ nav a.active {
 }
 
 .circle-2 {
-    inset: -28px;
+    inset: -26px;
     border-style: solid;
     border-color: rgba(141, 91, 76, 0.22);
     animation: pulseRing 3s ease-out infinite;
@@ -362,7 +377,7 @@ nav a.active {
 .hero-circle i {
     position: relative;
     z-index: 2;
-    font-size: 72px;
+    font-size: 68px;
     color: #6d4c3d;
     animation: floatIcon 3.2s ease-in-out infinite;
 }
@@ -373,12 +388,12 @@ nav a.active {
 
 .statistics-section,
 .services-section {
-    padding: 60px 0;
+    padding: 56px 0;
 }
 
 .section-title {
     text-align: center;
-    font-size: clamp(24px, 3vw, 32px);
+    font-size: clamp(22px, 3vw, 32px);
     color: #3e2723;
     margin: 0 0 10px;
     font-weight: 800;
@@ -387,21 +402,22 @@ nav a.active {
 .section-subtitle {
     text-align: center;
     max-width: 650px;
-    margin: 0 auto 40px;
+    margin: 0 auto 36px;
     color: #666;
+    font-size: clamp(14px, 1.4vw, 16px);
 }
 
 .statistics-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 22px;
+    gap: 20px;
 }
 
 .stat-card,
 .feature-card {
     background: #ffffff;
     border-radius: 16px;
-    padding: 28px 20px;
+    padding: 26px 18px;
     text-align: center;
     box-shadow: 0 8px 24px rgba(62, 39, 35, 0.06);
     border: 1px solid rgba(109, 76, 61, 0.08);
@@ -424,7 +440,7 @@ nav a.active {
 
 .stat-card i,
 .card-image i {
-    display: inline-block;
+display: inline-block;
     color: #6d4c3d;
     transition: transform 0.35s ease, color 0.35s ease;
 }
@@ -441,7 +457,7 @@ nav a.active {
 
 .stat-card h2 {
     margin: 6px 0;
-    font-size: 30px;
+    font-size: clamp(24px, 2.5vw, 30px);
     color: #5c3d2e;
 }
 
@@ -449,13 +465,13 @@ nav a.active {
 .feature-card p {
     margin: 0;
     color: #666;
-    font-size: 15px;
+    font-size: 14.5px;
 }
 
 .features-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-gap: 24px;
+    gap: 22px;
 }
 
 .card-image i {
@@ -472,7 +488,7 @@ gap: 24px;
 .feature-card h3 {
     margin: 0 0 10px;
     color: #3e2723;
-    font-size: 20px;
+    font-size: 19px;
 }
 
 /*==========================
@@ -480,12 +496,12 @@ gap: 24px;
 ==========================*/
 
 .page-hero {
-    padding: 70px 20px 30px;
+    padding: 64px 20px 28px;
     text-align: center;
 }
 
 .page-hero h1 {
-    font-size: clamp(28px, 4vw, 40px);
+    font-size: clamp(24px, 4vw, 40px);
     margin: 0 0 12px;
     color: #3e2723;
 }
@@ -499,9 +515,9 @@ gap: 24px;
 .calculator-box {
     width: 100%;
     max-width: 650px;
-    margin: 36px auto 0;
+    margin: 34px auto 0;
     background: #ffffff;
-    padding: 32px;
+    padding: 30px;
     border-radius: 18px;
     box-shadow: 0 10px 28px rgba(62, 39, 35, 0.08);
     animation: fadeUp 0.6s ease;
@@ -568,8 +584,8 @@ gap: 24px;
 footer {
     background: #ffffff;
     border-top: 1px solid rgba(92, 61, 46, 0.12);
-    padding: 40px 0 24px;
-    margin-top: 40px;
+    padding: 36px 0 22px;
+    margin-top: 36px;
 }
 
 .footer-content {
@@ -593,7 +609,8 @@ footer {
 
 .footer-social {
     display: flex;
-    gap: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 .footer-social a {
@@ -618,33 +635,34 @@ footer {
 footer hr {
     border: none;
     border-top: 1px solid #eee;
-    margin: 24px 0 16px;
+    margin: 22px 0 16px;
 }
 
 .copyright {
     text-align: center;
     margin: 0;
-    font-size: 14px;
+    font-size: 13.5px;
     color: #666;
 }
 
 .top-btn {
     position: fixed;
-    bottom: 24px;
-    left: 24px;
-    width: 44px;
-    height: 44px;
+    bottom: 20px;
+    left: 20px;
+    width: 42px;
+    height: 42px;
     border: none;
     border-radius: 50%;
     background: #6d4c3d;
     color: #ffffff;
-    font-size: 16px;
+    font-size: 15px;
     cursor: pointer;
     box-shadow: 0 6px 18px rgba(62, 39, 35, 0.2);
     opacity: 0;
     visibility: hidden;
     transform: translateY(12px);
-    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background-color 0.25s ease;
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.
+3s ease, background-color 0.25s ease;
     z-index: 999;
 }
 
@@ -659,8 +677,24 @@ footer hr {
 }
 
 /*==========================
-  RESPONSIVE DESIGN
+  MOBILE & TABLET RESPONSIVE
 ==========================*/
+
+@media (max-width: 1024px) {
+    header .container {
+        gap: 10px;
+    }
+
+    .search-box {
+        min-width: 150px;
+        max-width: 220px;
+    }
+
+    nav a {
+        font-size: 13px;
+        padding: 6px 9px;
+    }
+}
 
 @media (max-width: 992px) {
     .hero .container {
@@ -677,11 +711,15 @@ footer hr {
     }
 
     .features-grid {
-grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding: 0 14px;
+    }
+
     .menu-toggle {
         display: inline-flex;
     }
@@ -693,8 +731,10 @@ grid-template-columns: repeat(2, 1fr);
         right: 0;
         left: 0;
         background: #ffffff;
-        box-shadow: 0 10px 24px rgba(62, 39, 35, 0.12);
-        padding: 14px 20px;
+        box-shadow: 0 12px 24px rgba(62, 39, 35, 0.14);
+        padding: 12px 16px;
+        max-height: 75vh;
+        overflow-y: auto;
     }
 
     nav.show {
@@ -704,12 +744,13 @@ grid-template-columns: repeat(2, 1fr);
     nav ul {
         flex-direction: column;
         align-items: stretch;
-        gap: 6px;
+        gap: 4px;
         overflow-x: visible;
     }
 
     nav a {
         padding: 10px 14px;
+        font-size: 14px;
     }
 
     .search-box {
@@ -718,41 +759,76 @@ grid-template-columns: repeat(2, 1fr);
     }
 
     .hero {
-        padding: 45px 0 40px;
+        padding: 36px 0 32px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn,
+    .hero-buttons .btn-outline {
+        width: 100%;
     }
 
     .hero-circle {
-        width: 170px;
-        height: 170px;
+        width: 155px;
+        height: 155px;
     }
 
     .hero-circle i {
-        font-size: 56px;
+        font-size: 52px;
+    }
+
+    .circle-2 {
+        inset: -18px;
+    }
+
+    .statistics-section,
+    .services-section {
+        padding: 40px 0;
     }
 
     .statistics-grid,
     .features-grid {
         grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .stat-card,
+    .feature-card {
+        padding: 20px 16px;
     }
 
     .calculator-box {
-        margin: 30px auto 0;
-        padding: 22px 18px;
+        margin: 24px auto 0;
+        padding: 20px 14px;
+        border-radius: 14px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
     }
 }
 
 @media (max-width: 480px) {
     header .container {
         flex-wrap: wrap;
+        row-gap: 10px;
     }
 
     .search-box {
         order: 3;
         flex: 1 1 100%;
+        max-width: none;
     }
 
     .top-btn {
-        bottom: 16px;
-        left: 16px;
+        bottom: 14px;
+        left: 14px;
+        width: 38px;
+        height: 38px;
     }
 }
