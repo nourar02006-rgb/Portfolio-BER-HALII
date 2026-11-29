@@ -10,6 +10,28 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 function unifyLayout() {
+  <header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
+      <div class="brand-text-group">
+        <span class="brand-title">دليل المستفيد | وادي حلي</span>
+        <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
+      </div>
+    </a>
+    <nav class="main-nav" aria-label="القائمة الرئيسية">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html" class="active">عن الجمعية</a>
+      <a href="services.html">الخدمات والبرامج</a>
+      <a href="beneficiaries.html">الفئات المستفيدة</a>
+      <a href="documents.html">المستندات</a>
+      <a href="eligibility.html">حاسبة الاستحقاق</a>
+      <a href="faq.html">الأسئلة الشائعة</a>
+      <a href="contact.html">تواصل معنا</a>
+    </nav>
+  </div>
+</header>
+
   var headerHTML =
     '<div class="container header-inner">' +
     '<a href="index.html" class="brand">' +

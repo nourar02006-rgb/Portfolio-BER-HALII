@@ -13,7 +13,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <img src="/hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
+        <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
         <div class="brand-text-group">
           <span class="brand-title">دليل المستفيد | وادي حلي</span>
           <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
@@ -32,63 +32,63 @@
     </div>
   </header>
 
-  <div class="ticker-bar">
-    <div class="container ticker-wrapper">
-      <span class="ticker-label">تنبيهات الدليل</span>
-      <div class="ticker-track">
-        <div class="ticker-content">
-          <span>• تحديث بوابة استقبال طلبات الأسر المستحقة للعام الحالي</span>
-          <span>• يمكنك التحقق من أهليتك المبدئية عبر حاسبة الاستحقاق أدناه</span>
-          <span>• يرجى التأكد من إرفاق السجل الأسري وإثبات السكن بصيغة واضحة</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <main>
-    <section class="hero" style="padding-block: 2.75rem;">
-      <div class="container" style="display: block; text-align: center; max-width: 780px;">
-        <span class="hero-badge">التقييم المبدئي</span>
+    <section class="hero" style="padding-block: 2.25rem;">
+      <div class="container" style="display: block;">
+        <span class="hero-badge">التحقق المبدئي</span>
         <h1>حاسبة الاستحقاق التقديرية</h1>
-        <p>أدخل عمر مقدم الطلب، إجمالي الراتب الشهري، وعدد أفراد الأسرة للتحقق المبدئي من مدى انطباق شروط الاستحقاق.</p>
+        <p style="margin-bottom: 0;">أدخل بيانات المتقدم والأسرة لمعرفة مدى انطباق ضوابط الاستحقاق المبدئية لبرامج الجمعية.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
         <div class="calculator-box">
-          <div class="form-group">
-            <label for="age">عمر مقدم الطلب )</label>
-            <input type="number" id="age" min="18" max="110" placeholder="مثال: 38" />
-          </div>
+          <form id="eligibilityForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="applicantAge">عمر مقدم الطلب (الحد الأدنى 33 سنة)</label>
+                <input type="number" id="applicantAge" min="33" max="120" placeholder="مثال: 35" required />
+              </div>
 
-          <div class="form-group">
-            <label for="income">إجمالي الراتب أو الدخل الشهري للأسرة (بالريال السعودي)</label>
-            <input type="number" id="income" min="0" placeholder="مثال: 3500" />
-          </div>
+              <div class="form-group">
+                <label for="familySize">عدد أفراد الأسرة</label>
+                <input type="number" id="familySize" min="1" max="20" placeholder="مثال: 5" required />
+              </div>
 
-          <div class="form-group">
-            <label for="members">عدد أفراد الأسرة المقيمين في نفس المسكن</label>
-            <input type="number" id="members" min="1" max="25" placeholder="مثال: 5" />
-          </div>
+              <div class="form-group">
+                <label for="monthlyIncome">إجمالي الدخل الشهري / الراتب (ريال)</label>
+                <input type="number" id="monthlyIncome" min="0" placeholder="مثال: 1800" required />
+              </div>
 
-          <div class="form-group">
-            <label for="housing">حالة السكن</label>
-            <select id="housing">
-              <option value="rent">إيجار</option>
-              <option value="owned">ملك</option>
-              <option value="shared">سكن مشترك</option>
-            </select>
-          </div>
+              <div class="form-group">
+                <label for="housingType">حالة السكن</label>
+                <select id="housingType" required>
+                  <option value="">اختر حالة السكن</option>
+                  <option value="rent">إيجار</option>
+                  <option value="owned">ملك</option>
+                  <option value="shared"> شعبي</option>
+                </select>
+              </div>
 
-          <button type="button" id="calcBtn" class="btn btn-primary" style="width: 100%;">احسب الاستحقاق المبدئي</button>
+              <div class="form-group" style="grid-column: 1 / -1;">
+                <label for="category">الفئة الاجتماعية</label>
+                <select id="category" required>
+                  <option value="">اختر الفئة</option>
+                  <option value="orphan">أسرة أيتام</option>
+                  <option value="widow">أرملة / مطلقة</option>
+                  <option value="elderly">كبير سن / عاجز عن العمل</option>
+                  <option value="low_income">أسرة محدودة الدخل</option>
+                </select>
+              </div>
+            </div>
 
-          <div id="eligibilityResult" class="result-box" style="display: none;"></div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+              احسب الاستحقاق المبدئي
+            </button>
+          </form>
 
-          <div style="margin-top: 1.25rem; padding: 0.95rem 1.15rem; background-color: #fbf9f5; border: 1px solid #e2d9c8; border-right: 4px solid #c98f1d; border-radius: 10px; font-size: 0.9rem; color: #5a6570;">
-            <strong style="color: #0b5fa5;">تنبيه وملاحظة هامة:</strong>
-النتيجة الظاهرة من هذه الحاسبة هي <strong>نتيجة تقديرية مبدئية وليست نهائية</strong>، ويعتمد القبول والاعتماد النهائي للاستحقاق على مراجعة المستندات الرسمية والبحث الميداني من قِبل لجنة البحث والدراسة في جمعية البر الأهلية بوادي حلي.
-          </div>
+          <div id="result" class="result-box"></div>
         </div>
       </div>
     </section>
@@ -96,7 +96,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-rights">
+<div class="footer-rights">
         <p>جميع الحقوق محفوظة © جمعية البر الأهلية بوادي حلي</p>
         <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
       </div>
@@ -111,47 +111,29 @@
   </footer>
 
   <script>
-    document.getElementById("calcBtn").onclick = function () {
-      var age = parseInt(document.getElementById("age").value, 10);
-      var income = parseFloat(document.getElementById("income").value);
-      var members = parseInt(document.getElementById("members").value, 10);
-      var housing = document.getElementById("housing").value;
-      var box = document.getElementById("eligibilityResult");
+    document.getElementById('eligibilityForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const age = parseInt(document.getElementById('applicantAge').value, 10);
+      const size = parseInt(document.getElementById('familySize').value, 10);
+      const income = parseFloat(document.getElementById('monthlyIncome').value);
+      const resultBox = document.getElementById('result');
 
-      if (isNaN(age) || age < 18 || isNaN(income) || income < 0 || isNaN(members) || members < 1) {
-        box.style.display = "block";
-        box.style.backgroundColor = "#fdf0ed";
-        box.style.color = "#9b2c1b";
-        box.style.borderColor = "#f5c2b8";
-        box.innerHTML = "يرجى إدخال العمر (18 سنة فأكثر)، وإجمالي الراتب الشهري، وعدد أفراد الأسرة بشكل صحيح.";
+      resultBox.classList.add('show');
+
+      if (age < 33) {
+        resultBox.style.borderRightColor = '#c98f1d';
+        resultBox.innerHTML = 'ℹ️ <strong>غير مطابق لشرط العمر:</strong> يجب ألا يقل عمر مقدم الطلب عن <strong>33 سنة</strong> حسب ضوابط الاستحقاق المعتمدة.';
         return;
       }
 
-      var netIncome = housing === "rent" ? Math.max(0, income - 500) : income;
-      var perPerson = Math.round(netIncome / members);
-      var isSenior = age >= 60;
-
-      box.style.display = "block";
-      if (perPerson <= 1500 || (isSenior && perPerson <= 2000)) {
-        box.style.backgroundColor = "rgba(13, 122, 95, 0.12)";
-        box.style.color = "#0d7a5f";
-        box.style.borderColor = "rgba(13, 122, 95, 0.3)";
-        box.innerHTML =
-          "<strong>مؤهل مبدئياً للحصول على الدعم:</strong><br>" +
-          "بناءً على العمر (<strong>" + age + " سنة</strong>) وعدد الأفراد (<strong>" + members + "</strong>)، " +
-          "يبلغ متوسط الدخل التقديري للفرد <strong>" + perPerson + " ريال</strong> (ضمن الحد المعتمد).<br>" +
-          "<small>يرجى ملاحظة أن هذه النتيجة مبدئية وليست نهائية، والاعتماد النهائي يكون بعد مراجعة الجمعية للمستندات.</small>";
+      if (income <= 2000 && size >= 1) {
+        resultBox.style.borderRightColor = '#0d7a5f';
+        resultBox.innerHTML = '✅ <strong>مؤهل مبدئياً:</strong> بيانات المتقدم والأسرة تنطبق عليها ضوابط الاستحقاق المبدئية (العمر 33 سنة فأكثر والراتب 2000 ريال فأقل). يرجى تجهيز الوثائق المطلوبة من صفحة <a href="documents.html" style="text-decoration:underline;color:#0b5fa5;">المستندات</a> ومراجعة الجمعية.';
       } else {
-        box.style.backgroundColor = "rgba(201, 143, 29, 0.14)";
-        box.style.color = "#8a5e08";
-        box.style.borderColor = "rgba(201, 143, 29, 0.35)";
-        box.innerHTML =
-          "<strong>غير مؤهل مبدئياً للدعم النقدي المباشر:</strong><br>" +
-          "متوسط الدخل التقديري للفرد هو <strong>" + perPerson + " ريال</strong> (يتجاوز حد الدعم النقدي الأساسي)، " +
-          "ويمكنكم التقديم للاستفادة من البرامج الموسمية ومبادرات تأهيل الطلاب.<br>" +
-          "<small>ملاحظة: هذه النتيجة تقديرية وليست نهائية، ويخضع الطلب للتقييم النهائي بعد مراجعة الجمعية.</small>";
+        resultBox.style.borderRightColor = '#c98f1d';
+        resultBox.innerHTML = 'ℹ️ <strong>غير مطابق لشرط الدخل:</strong> إجمالي الراتب الشهري يتجاوز الحد الأعلى المعتمد للاستحقاق وهو <strong>2000 ريال</strong>.';
       }
-    };
+    });
   </script>
 </body>
 </html>
