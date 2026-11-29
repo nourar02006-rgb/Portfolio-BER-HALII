@@ -20,14 +20,9 @@
         </div>
       </a>
 
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
 
       <div class="mobile-drawer" id="mobileDrawer">
-        <div class="mobile-search-box">
-          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
-          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
-        </div>
-
         <nav class="main-nav" aria-label="القائمة الرئيسية">
           <a href="index.html">الرئيسية</a>
           <a href="about.html" class="active">عن الجمعية</a>
@@ -103,45 +98,18 @@
       <div class="footer-social" aria-label="قنوات التواصل">
         <a href="contact.html" title="الموقع والعنوان">📍</a>
         <a href="contact.html" title="الهاتف">📞</a>
-        <a href="contact.
-html" title="البريد الإلكتروني">✉️</a>
+        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
       </div>
 
       <div class="footer-rights">
         <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
-        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+<p class="developer-credit">تصميم وتطوير: <strong>نوره احمد</strong></p>
       </div>
     </div>
   </footer>
 
   <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
 
-  <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileDrawer = document.getElementById('mobileDrawer');
-    if (menuToggle && mobileDrawer) {
-      menuToggle.addEventListener('click', () => {
-        mobileDrawer.classList.toggle('open');
-        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
-      });
-    }
-
-    const quickSearch = document.getElementById('quickNavSearch');
-    const quickBtn = document.getElementById('quickNavBtn');
-    function goQuickSearch() {
-      const q = (quickSearch.value || '').trim();
-      if (!q) return;
-      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
-      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
-      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
-      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
-      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
-      else location.href = 'services.html';
-    }
-    if (quickBtn && quickSearch) {
-      quickBtn.addEventListener('click', goQuickSearch);
-      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>

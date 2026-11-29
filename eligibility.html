@@ -20,14 +20,9 @@
         </div>
       </a>
 
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
 
       <div class="mobile-drawer" id="mobileDrawer">
-        <div class="mobile-search-box">
-          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
-          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
-        </div>
-
         <nav class="main-nav" aria-label="القائمة الرئيسية">
           <a href="index.html">الرئيسية</a>
           <a href="about.html">عن الجمعية</a>
@@ -58,7 +53,7 @@
             <div class="form-grid">
               <div class="form-group">
                 <label for="applicantAge">عمر مقدم الطلب (الحد الأدنى 33 سنة)</label>
-                <input type="number" id="applicantAge" min="33" max="120" placeholder="مثال: 35" required />
+                <input type="number" id="applicantAge" min="18" max="120" placeholder="مثال: 35" required />
               </div>
 
               <div class="form-group">
@@ -90,15 +85,14 @@
                   <option value="elderly">كبير سن / عاجز عن العمل</option>
                   <option value="low_income">أسرة محدودة الدخل</option>
                 </select>
-</div>
+              </div>
             </div>
 
             <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
               احسب الاستحقاق المبدئي
             </button>
           </form>
-
-          <div id="result" class="result-box"></div>
+<div id="result" class="result-box"></div>
         </div>
       </div>
     </section>
@@ -122,63 +116,13 @@
 
       <div class="footer-rights">
         <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
-        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد</strong></p>
       </div>
     </div>
   </footer>
 
   <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
 
-  <script>
-    const menuToggle = document.getElementById('menuToggle');
-    const mobileDrawer = document.getElementById('mobileDrawer');
-    if (menuToggle && mobileDrawer) {
-      menuToggle.addEventListener('click', () => {
-        mobileDrawer.classList.toggle('open');
-        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
-      });
-    }
-
-    const quickSearch = document.getElementById('quickNavSearch');
-    const quickBtn = document.getElementById('quickNavBtn');
-    function goQuickSearch() {
-      const q = (quickSearch.value || '').trim();
-      if (!q) return;
-      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
-      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
-      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
-      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
-      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
-      else location.href = 'services.html';
-    }
-    if (quickBtn && quickSearch) {
-      quickBtn.addEventListener('click', goQuickSearch);
-      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
-    }
-
-    document.getElementById('eligibilityForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const age = parseInt(document.getElementById('applicantAge').value, 10);
-      const size = parseInt(document.getElementById('familySize').value, 10);
-      const income = parseFloat(document.getElementById('monthlyIncome').value);
-      const resultBox = document.getElementById('result');
-
-      resultBox.classList.add('show');
-
-      if (age < 33) {
-        resultBox.style.borderRightColor = '#c98f1d';
-        resultBox.innerHTML = 'ℹ️ <strong>غير مطابق لشرط العمر:</strong> يجب ألا يقل عمر مقدم الطلب عن <strong>33 سنة</strong> حسب ضوابط الاستحقاق المعتمدة.';
-        return;
-      }
-
-      if (income <= 2000 && size >= 1) {
-        resultBox.style.borderRightColor = '#0d7a5f';
-        resultBox.innerHTML = '✅ <strong>مؤهل مبدئياً:</strong> بيانات المتقدم والأسرة تنطبق عليها ضوابط الاستحقاق المبدئية (العمر 33 سنة فأكثر والراتب 2000 ريال فأقل). يرجى تجهيز الوثائق المطلوبة من صفحة <a href="documents.html" style="text-decoration:underline;color:#0b5fa5;">المستندات</a> ومراجعة الجمعية.';
-      } else {
-        resultBox.style.borderRightColor = '#c98f1d';
-        resultBox.innerHTML = 'ℹ️ <strong>غير مطابق لشرط الدخل:</strong> إجمالي الراتب الشهري يتجاوز الحد الأعلى المعتمد للاستحقاق وهو <strong>2000 ريال</strong>.';
-      }
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
