@@ -13,7 +13,7 @@ function unifyLayout() {
   var headerHTML =
     '<div class="container header-inner">' +
     '<a href="index.html" class="brand">' +
-    '<img src="images/hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />' +
+    '<img src="/hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />' +
     '<div class="brand-text-group">' +
     '<span class="brand-title">دليل المستفيد | وادي حلي</span>' +
     '<span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>' +
