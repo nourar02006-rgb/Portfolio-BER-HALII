@@ -11,128 +11,78 @@
 </head>
 <body>
   <header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="brand">
-      <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
-      <div class="brand-text-group">
-        <span class="brand-title">دليل المستفيد | وادي حلي</span>
-        <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
-      </div>
-    </a>
-    <nav class="main-nav" aria-label="القائمة الرئيسية">
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html" class="active">عن الجمعية</a>
-      <a href="services.html">الخدمات والبرامج</a>
-      <a href="beneficiaries.html">الفئات المستفيدة</a>
-      <a href="documents.html">المستندات</a>
-      <a href="eligibility.html">حاسبة الاستحقاق</a>
-      <a href="faq.html">الأسئلة الشائعة</a>
-      <a href="contact.html">تواصل معنا</a>
-    </nav>
-  </div>
-</header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
+        <div class="brand-text-group">
+          <span class="brand-title">دليل المستفيد</span>
+          <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
+        </div>
+      </a>
 
-  <header class="site-header"></header>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-search-box">
+          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
+          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
+        </div>
+
+        <nav class="main-nav" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html" class="active">عن الجمعية</a>
+          <a href="services.html">الخدمات والبرامج</a>
+          <a href="beneficiaries.html">الفئات المستفيدة</a>
+          <a href="documents.html">المستندات</a>
+          <a href="eligibility.html">حاسبة الاستحقاق</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
   <main>
-    <section class="hero" style="padding-block: 2.75rem;">
-      <div class="container" style="display: block; text-align: center; max-width: 780px;">
+    <section class="hero" style="padding-block: 2.5rem;">
+      <div class="container" style="display: block;">
         <span class="hero-badge">الهوية المؤسسية</span>
         <h1>عن جمعية البر الأهلية بوادي حلي</h1>
-        <p>مؤسسة خيرية رائدة تعمل على تمكين الأسر المستحقة وتعزيز التكافل الاجتماعي في وادي حلي وفق أعلى معايير الحوكمة.</p>
+        <p style="margin-bottom: 0;">مؤسسة خيرية أهلية تُعنى برعاية الأسر المستحقة والأيتام وكبار السن وتنمية المجتمع المحلي في مركز وادي حلي.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="section-title">
-          <span class="badge">الركائز الأساسية</span>
-          <h2>الرؤية والرسالة والقيم</h2>
-        </div>
-
-        <div class="grid-3-fixed">
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-            </div>
-            <h3>الرؤية</h3>
-            <p>الريادة والتميز في العمل الخيري والتنموي لتحقيق الاكتفاء الذاتي والاستقرار الأسري في مجتمع وادي حلي.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-            </div>
-            <h3>الرسالة</h3>
-            <p>تقديم خدمات رعوية وتنموية نوعية للأسر المستحقة بكفاءة وشفافية عالية، من خلال برامج مستدامة وشراكات فاعلة.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-            </div>
-            <h3>القيم</h3>
-            <p>الأمانة والشفافية، حفظ كرامة المستفيد، الإتقان المؤسسي، والعمل بروح الفريق الواحد.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-soft">
-      <div class="container">
-        <div class="section-title">
-          <span class="badge">محاور العمل</span>
-          <h2>أهداف الجمعية ومرتكزاتها</h2>
-        </div>
-
         <div class="pillars-grid">
           <div class="pillar-box">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
+            <div class="card-icon">🎯</div>
             <div>
-              <h4>الدعم والرعاية</h4>
-              <p>توفير المساعدات المالية والعينية الطارئة والدورية لتأمين الحياة الكريمة للأسر الأشد احتياجاً.</p>
+              <h4>رسالتنا</h4>
+              <p>تقديم خدمات اجتماعية وتنموية متميزة للأسر المستحقة في وادي حلي بكفاءة وشفافية، والانتقال بالمستفيدين من الرعاية إلى الاكتفاء.</p>
             </div>
           </div>
 
           <div class="pillar-box">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-            </div>
+            <div class="card-icon">🔭</div>
             <div>
-              <h4>التنمية والتمكين</h4>
-              <p>نقل الأسر من الرعوية إلى التنموية عبر تأهيل الأبناء تعليمياً ومهنياً ودعم المشاريع الصغيرة.</p>
+              <h4>رؤيتنا</h4>
+              <p>الريادة في العمل الخيري والتنموي المؤسسي على مستوى المنطقة بما يحقق التكافل الاجتماعي والاستدامة.</p>
             </div>
           </div>
 
           <div class="pillar-box">
-            <div class="card-icon">
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
+            <div class="card-icon">💎</div>
             <div>
-              <h4>توجيه الدعم بدقة</h4>
-              <p>تطبيق معايير الحوكمة والبحث الميداني الدقيق لضمان وصول كل مساعدة لمستحقها الفعلي.</p>
+              <h4>قيمنا</h4>
+              <p>الأمانة، الشفافية، الإتقان، حفظ كرامة المستفيد، والشراكة المجتمعية الفاعلة.</p>
             </div>
           </div>
 
           <div class="pillar-box">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
+            <div class="card-icon">📌</div>
             <div>
-              <h4>خدمة وادي حلي</h4>
-              <p>تغطية شاملة لكافة قرى ومراكز وادي حلي والوصول للأسر المتعففة في أماكن إقامتها.</p>
-            </div>
-          </div>
-
-          <div class="pillar-box" style="grid-column: 1 / -1;">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <div>
-              <h4>تعزيز التكافل المجتمعي</h4>
-              <p>بناء جسور التواصل والشراكة بين أفراد المجتمع والمؤسسات الأهلية لرفع جودة الحياة وترسيخ قيم التراحم.</p>
+              <h4>نطاق الخدمة</h4>
+              <p>تغطي خدمات الجمعية قرى وهجر مركز وادي حلي وفق ضوابط البحث الاجتماعي المعتمدة.</p>
             </div>
           </div>
         </div>
@@ -140,7 +90,58 @@
     </section>
   </main>
 
-  <footer class="site-footer"></footer>
-  <script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links-inline">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الجمعية</a>
+        <a href="services.html">الخدمات</a>
+        <a href="eligibility.html">حاسبة الاستحقاق</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+
+      <div class="footer-social" aria-label="قنوات التواصل">
+        <a href="contact.html" title="الموقع والعنوان">📍</a>
+        <a href="contact.html" title="الهاتف">📞</a>
+        <a href="contact.
+html" title="البريد الإلكتروني">✉️</a>
+      </div>
+
+      <div class="footer-rights">
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+
+    const quickSearch = document.getElementById('quickNavSearch');
+    const quickBtn = document.getElementById('quickNavBtn');
+    function goQuickSearch() {
+      const q = (quickSearch.value || '').trim();
+      if (!q) return;
+      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
+      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
+      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
+      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
+      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
+      else location.href = 'services.html';
+    }
+    if (quickBtn && quickSearch) {
+      quickBtn.addEventListener('click', goQuickSearch);
+      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
+    }
+  </script>
 </body>
 </html>

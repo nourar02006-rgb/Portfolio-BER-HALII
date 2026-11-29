@@ -10,95 +10,142 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header"></header>
   <header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="brand">
-      <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
-      <div class="brand-text-group">
-        <span class="brand-title">دليل المستفيد | وادي حلي</span>
-        <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
-      </div>
-    </a>
-    <nav class="main-nav" aria-label="القائمة الرئيسية">
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html" class="active">عن الجمعية</a>
-      <a href="services.html">الخدمات والبرامج</a>
-      <a href="beneficiaries.html">الفئات المستفيدة</a>
-      <a href="documents.html">المستندات</a>
-      <a href="eligibility.html">حاسبة الاستحقاق</a>
-      <a href="faq.html">الأسئلة الشائعة</a>
-      <a href="contact.html">تواصل معنا</a>
-    </nav>
-  </div>
-</header>
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
+        <div class="brand-text-group">
+          <span class="brand-title">دليل المستفيد</span>
+          <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
+        </div>
+      </a>
 
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-search-box">
+          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
+          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
+        </div>
+
+        <nav class="main-nav" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الجمعية</a>
+          <a href="services.html">الخدمات والبرامج</a>
+          <a href="beneficiaries.html" class="active">الفئات المستفيدة</a>
+          <a href="documents.html">المستندات</a>
+          <a href="eligibility.html">حاسبة الاستحقاق</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
   <main>
-    <section class="hero" style="padding-block: 2.75rem;">
-      <div class="container" style="display: block; text-align: center; max-width: 780px;">
-        <span class="hero-badge">نطاق الرعاية</span>
+    <section class="hero" style="padding-block: 2.5rem;">
+      <div class="container" style="display: block;">
+        <span class="hero-badge">المستحقون للرعاية</span>
         <h1>الفئات المستفيدة من خدمات الجمعية</h1>
-        <p>تحدد الجمعية أولويات الدعم وفق معايير دقيقة تضمن وصول المساعدات لمستحقيها الفعليين في وادي حلي.</p>
+        <p style="margin-bottom: 0;">تستهدف برامج الجمعية الفئات الأشد احتياجاً في نطاق وادي حلي وفق ضوابط البحث الاجتماعي المعتمدة.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="grid-3-fixed">
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h3>الأسر ذوي الدخل المحدود</h3>
-            <p>الأسر المقيمة داخل النطاق الجغرافي لوادي حلي والتي يقل متوسط دخل الفرد فيها عن الحد المعتمد للاستحقاق.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-            </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">👶</div>
             <h3>الأيتام وأسرهم</h3>
-            <p>رعاية متكاملة للأيتام تشمل الكفالة الشهرية، السلال الغذائية، والدعم التعليمي والصحي المستمر.</p>
-          </article>
+            <p>كفالة شاملة ورعاية تعليمية وصحية ومعيشية للأيتام داخل أسرهم لضمان نشأتهم في بيئة مستقرة.</p>
+          </div>
 
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-            </div>
+          <div class="service-card">
+            <div class="service-icon">🧕</div>
             <h3>الأرامل والمطلقات</h3>
-            <p>تمكين الأسر التي تعولها امرأة وتوفير الدعم المعيشي والسكني وبرامج التأهيل المهني.</p>
-          </article>
+            <p>دعم مالي وعيني وتأهيلي للأرامل والمطلقات اللاتي يعلن أسراً وليس لديهن مصدر دخل كافٍ.</p>
+          </div>
 
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3>كبار السن وذوو الإعاقة</h3>
-            <p>تقديم الإعانات الدورية وتوفير المستلزمات الطبية والأجهزة المساندة لمن لا عائل لهم.</p>
-          </article>
+          <div class="service-card">
+            <div class="service-icon">👴</div>
+            <h3>كبار السن والعاجزون</h3>
+            <p>رعاية كبار السن ومن يعانون من أمراض مزمنة أو إعاقات تمنعهم من العمل والكسب.</p>
+          </div>
 
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </div>
-            <h3>الطلاب والطالبات</h3>
-            <p>مساندة أبناء الأسر المسجلة بالمستلزمات المدرسية والحقائب التعليمية وبرامج التحفيز والتفوق.</p>
-          </article>
+          <div class="service-card">
+            <div class="service-icon">🏡</div>
+            <h3>الأسر محدودة الدخل</h3>
+            <p>الأسر التي يقل دخلها الشهري عن حد الاستحقاق المعتمد (2000 ريال فأقل) مع وجود التزامات أسرية.</p>
+          </div>
 
-          <article class="card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-            </div>
-            <h3>الحالات الطارئة</h3>
-            <p>التدخل السريع لمساندة الأسر المتضررة من الظروف الاستثنائية أو الكوارث الطارئة.</p>
-          </article>
+          <div class="service-card">
+            <div class="service-icon">🎓</div>
+            <h3>الطلاب والطالبات المحتاجون</h3>
+            <p>أبناء وبنات الأسر المستفيدة في مراحل التعليم العام والجامعي لتوفير احتياجاتهم الدراسية.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">🩺</div>
+            <h3>ذوو الإعاقة والمرضى</h3>
+            <p>توفير الأجهزة الطبية المساندة والرعاية الصحية اللازمة للحالات المسجلة لدى الجمعية.</p>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer"></footer>
-<script src="script.js"></script>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links-inline">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الجمعية</a>
+        <a href="services.
+html">الخدمات</a>
+        <a href="eligibility.html">حاسبة الاستحقاق</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+
+      <div class="footer-social" aria-label="قنوات التواصل">
+        <a href="contact.html" title="الموقع والعنوان">📍</a>
+        <a href="contact.html" title="الهاتف">📞</a>
+        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
+      </div>
+
+      <div class="footer-rights">
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+
+    const quickSearch = document.getElementById('quickNavSearch');
+    const quickBtn = document.getElementById('quickNavBtn');
+    function goQuickSearch() {
+      const q = (quickSearch.value || '').trim();
+      if (!q) return;
+      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
+      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
+      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
+      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
+      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
+      else location.href = 'services.html';
+    }
+    if (quickBtn && quickSearch) {
+      quickBtn.addEventListener('click', goQuickSearch);
+      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
+    }
+  </script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>دليل المستفيد | جمعية البر الأهلية بوادي حلي</title>
+  <title>الخدمات والبرامج | جمعية البر الأهلية بوادي حلي</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
@@ -15,124 +15,103 @@
       <a href="index.html" class="brand">
         <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
         <div class="brand-text-group">
-          <span class="brand-title">دليل المستفيد | وادي حلي</span>
+          <span class="brand-title">دليل المستفيد</span>
           <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
         </div>
       </a>
-      <nav class="main-nav" aria-label="القائمة الرئيسية">
-        <a href="index.html" class="active">الرئيسية</a>
-        <a href="about.html">عن الجمعية</a>
-        <a href="services.html">الخدمات والبرامج</a>
-        <a href="beneficiaries.html">الفئات المستفيدة</a>
-        <a href="documents.html">المستندات</a>
-        <a href="eligibility.html">حاسبة الاستحقاق</a>
-        <a href="faq.html">الأسئلة الشائعة</a>
-        <a href="contact.html">تواصل معنا</a>
-      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-search-box">
+          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
+          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
+        </div>
+
+        <nav class="main-nav" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الجمعية</a>
+          <a href="services.html" class="active">الخدمات والبرامج</a>
+          <a href="beneficiaries.html">الفئات المستفيدة</a>
+          <a href="documents.html">المستندات</a>
+          <a href="eligibility.html">حاسبة الاستحقاق</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
     </div>
   </header>
 
-  <div class="ticker-bar">
-    <div class="container ticker-wrapper">
-      <span class="ticker-label">تنبيهات الدليل</span>
-      <div class="ticker-track">
-        <div class="ticker-content">
-          <span>• تحديث بوابة استقبال طلبات الأسر المستحقة للعام الحالي</span>
-          <span>• يمكنك التحقق من أهليتك المبدئية عبر حاسبة الاستحقاق</span>
-          <span>• يرجى التأكد من إرفاق السجل الأسري وإثبات السكن بصيغة واضحة</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <span class="hero-badge">بوابة الخدمات الإلكترونية</span>
-          <h1>دليل المستفيد الشامل لخدمات <span>جمعية البر الأهلية بوادي حلي</span></h1>
-          <p>منصة تعريفية متكاملة تساعد الأسر المستحقة والأيتام وكبار السن على معرفة البرامج المتاحة، وشروط الاستحقاق، والمستندات المطلوبة بكل وضوح ويسر.</p>
-          <div class="hero-buttons">
-            <a href="eligibility.html" class="btn btn-primary">تحقق من أهليتك الآن</a>
-            <a href="services.html" class="btn btn-secondary">استعرض البرامج والخدمات</a>
-          </div>
-        </div>
-        <div class="hero-image">
-          <img src="hero-services.jpg" alt="خدمات جمعية البر الأهلية بوادي حلي" />
-        </div>
+    <section class="hero" style="padding-block: 2.5rem;">
+      <div class="container" style="display: block;">
+        <span class="hero-badge">برامج الرعاية والتنمية</span>
+        <h1>الخدمات والبرامج المقدمة للمستفيدين</h1>
+        <p style="margin-bottom: 0;">نقدم حزمة متكاملة من البرامج الإغاثية والتنموية لتمكين الأسر المستحقة في وادي حلي.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="section-title">
-          <h2>أبرز البرامج والمساعدات</h2>
-          <p>نعمل على تقديم رعاية تنموية واجتماعية مستدامة تلبي احتياجات الأسر في وادي حلي</p>
-        </div>
-
-        <div class="grid-3-fixed">
+        <div class="services-grid">
           <div class="service-card">
-            <img src="financial-aid.jpg" alt="المساعدات المالية" />
+            <img src="financial-aid.jpg" alt="المساعدات المالية الدورية" />
             <h3>المساعدات المالية الدورية</h3>
-            <p>دعم مالي منتظم للأسر الأشد حاجة، والأرامل، والمطلقات، وكبار السن وفق ضوابط الاستحقاق المعتمدة.</p>
-            <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
+            <p>مخصصات مالية شهرية أو موسمية للأسر الأشد احتياجاً لتغطية الالتزامات المعيشية الأساسية.</p>
+            <ul class="card-list">
+              <li>إيداع مباشر في الحساب البنكي للمستفيد</li>
+              <li>أولوية للأرامل والأيتام وكبار السن</li>
+            </ul>
           </div>
 
           <div class="service-card">
             <img src="food-baskets.jpg" alt="السلال الغذائية" />
             <h3>السلال الغذائية والتموين</h3>
-            <p>توفير الاحتياجات الغذائية الأساسية للأسر المستفيدة على مدار العام وفي المواسم المباركة.</p>
-            <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
+            <p>تأمين السلال الغذائية المتكاملة للأسر المسجلة طوال العام وفي شهر رمضان المبارك.</p>
+            <ul class="card-list">
+              <li>مواد غذائية أساسية عالية الجودة</li>
+              <li>توزيع دوري حسب عدد أفراد الأسرة</li>
+            </ul>
           </div>
 
           <div class="service-card">
             <img src="students-support.jpg" alt="رعاية الطلاب" />
             <h3>حقيبة الطالب والرعاية التعليمية</h3>
-            <p>دعم الطلاب والطالبات من أبناء الأسر المستفيدة بالمستلزمات الدراسية لضمان استمرار مسيرتهم التعليمية.</p>
-            <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
-          </div>
-</div>
-      </div>
-    </section>
-
-    <section class="section section-soft">
-      <div class="container">
-        <div class="section-title">
-          <h2>خطوات الاستفادة من خدمات الجمعية</h2>
-          <p>تعرف على رحلة المستفيد من التحقق المبدئي وحتى اعتماد الملف</p>
-        </div>
-
-        <div class="pillars-grid">
-          <div class="pillar-box">
-            <div class="card-icon">١</div>
-            <div>
-              <h4>التحقق من الاستحقاق المبدئي</h4>
-              <p>استخدم حاسبة الاستحقاق لمعرفة مدى انطباق الشروط الأساسية على وضع الأسرة.</p>
-            </div>
+            <p>توفير المستلزمات المدرسية والكسوة الدراسية لأبناء الأسر المستفيدة في جميع المراحل.</p>
+            <ul class="card-list">
+              <li>حقائب وأدوات مكتبية متكاملة</li>
+              <li>دعم المتفوقين من أبناء المستفيدين</li>
+            </ul>
           </div>
 
-          <div class="pillar-box">
-            <div class="card-icon">٢</div>
-            <div>
-              <h4>تجهيز المستندات المطلوبة</h4>
-              <p>راجع قائمة الوثائق الرسمية مثل الهوية الوطنية، سجل الأسرة، وإثبات السكن والدخل.</p>
-            </div>
+          <div class="service-card">
+            <div class="service-icon">🏠</div>
+            <h3>ترميم وتحسين المساكن</h3>
+            <p>صيانة وترميم منازل الأسر المستحقة وتوفير الأجهزة الكهربائية الضرورية لضمان سكن آمن.</p>
+            <ul class="card-list">
+              <li>تأهيل المنازل المتضررة</li>
+              <li>تأمين أجهزة التكييف والثلاجات</li>
+            </ul>
           </div>
 
-          <div class="pillar-box">
-            <div class="card-icon">٣</div>
-            <div>
-              <h4>تقديم الطلب للجمعية</h4>
-              <p>مراجعة مقر الجمعية بوادي حلي أو القنوات الرسمية المعتمدة لتسليم الملف.</p>
-            </div>
+          <div class="service-card">
+<div class="service-icon">🩺</div>
+            <h3>الرعاية الصحية والأجهزة الطبية</h3>
+            <p>توفير الأجهزة الطبية المساندة للكبار وذوي الإعاقة والمساهمة في تكاليف العلاج الضروري.</p>
+            <ul class="card-list">
+              <li>كراسي متحركة وأسرة طبية</li>
+              <li>تنسيق مع الجهات الصحية بالمنطقة</li>
+            </ul>
           </div>
 
-          <div class="pillar-box">
-            <div class="card-icon">٤</div>
-            <div>
-              <h4>الدراسة والبحث الميداني</h4>
-              <p>تقوم لجنة البحث بدراسة الحالة واعتماد الاستحقاق النهائي وإشعار المستفيد.</p>
-            </div>
+          <div class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>التدريب والتأهيل المهني</h3>
+            <p>تمكين أبناء وبنات الأسر المستفيدة عبر برامج تدريبية تؤهلهم لسوق العمل والاعتماد على الذات.</p>
+            <ul class="card-list">
+              <li>دورات حرفية وتقنية معتمدة</li>
+              <li>دعم مشاريع الأسر المنتجة</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -141,10 +120,6 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-rights">
-        <p>جميع الحقوق محفوظة © جمعية البر الأهلية بوادي حلي</p>
-        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
-      </div>
       <div class="footer-links-inline">
         <a href="index.html">الرئيسية</a>
         <a href="about.html">عن الجمعية</a>
@@ -152,7 +127,48 @@
         <a href="eligibility.html">حاسبة الاستحقاق</a>
         <a href="contact.html">تواصل معنا</a>
       </div>
+
+      <div class="footer-social" aria-label="قنوات التواصل">
+        <a href="contact.html" title="الموقع والعنوان">📍</a>
+        <a href="contact.html" title="الهاتف">📞</a>
+        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
+      </div>
+
+      <div class="footer-rights">
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
     </div>
   </footer>
+
+  <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+
+    const quickSearch = document.getElementById('quickNavSearch');
+    const quickBtn = document.getElementById('quickNavBtn');
+    function goQuickSearch() {
+      const q = (quickSearch.value || '').trim();
+      if (!q) return;
+      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
+      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
+      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
+      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
+      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
+      else location.href = 'services.html';
+    }
+    if (quickBtn && quickSearch) {
+      quickBtn.addEventListener('click', goQuickSearch);
+      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
+    }
+  </script>
 </body>
 </html>

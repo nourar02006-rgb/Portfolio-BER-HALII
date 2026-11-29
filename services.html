@@ -15,25 +15,35 @@
       <a href="index.html" class="brand">
         <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
         <div class="brand-text-group">
-          <span class="brand-title">دليل المستفيد | وادي حلي</span>
+          <span class="brand-title">دليل المستفيد</span>
           <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
         </div>
       </a>
-      <nav class="main-nav" aria-label="القائمة الرئيسية">
-        <a href="index.html">الرئيسية</a>
-        <a href="about.html">عن الجمعية</a>
-        <a href="services.html" class="active">الخدمات والبرامج</a>
-        <a href="beneficiaries.html">الفئات المستفيدة</a>
-        <a href="documents.html">المستندات</a>
-        <a href="eligibility.html">حاسبة الاستحقاق</a>
-        <a href="faq.html">الأسئلة الشائعة</a>
-        <a href="contact.html">تواصل معنا</a>
-      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-search-box">
+          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
+          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
+        </div>
+
+        <nav class="main-nav" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الجمعية</a>
+          <a href="services.html" class="active">الخدمات والبرامج</a>
+          <a href="beneficiaries.html">الفئات المستفيدة</a>
+          <a href="documents.html">المستندات</a>
+          <a href="eligibility.html">حاسبة الاستحقاق</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero" style="padding-block: 2.25rem;">
+    <section class="hero" style="padding-block: 2.5rem;">
       <div class="container" style="display: block;">
         <span class="hero-badge">برامج الرعاية والتنمية</span>
         <h1>الخدمات والبرامج المقدمة للمستفيدين</h1>
@@ -85,7 +95,7 @@
           </div>
 
           <div class="service-card">
-            <div class="service-icon">🩺</div>
+<div class="service-icon">🩺</div>
             <h3>الرعاية الصحية والأجهزة الطبية</h3>
             <p>توفير الأجهزة الطبية المساندة للكبار وذوي الإعاقة والمساهمة في تكاليف العلاج الضروري.</p>
             <ul class="card-list">
@@ -95,7 +105,7 @@
           </div>
 
           <div class="service-card">
-<div class="service-icon">🤝</div>
+            <div class="service-icon">🤝</div>
             <h3>التدريب والتأهيل المهني</h3>
             <p>تمكين أبناء وبنات الأسر المستفيدة عبر برامج تدريبية تؤهلهم لسوق العمل والاعتماد على الذات.</p>
             <ul class="card-list">
@@ -110,10 +120,6 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-rights">
-        <p>جميع الحقوق محفوظة © جمعية البر الأهلية بوادي حلي</p>
-        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
-      </div>
       <div class="footer-links-inline">
         <a href="index.html">الرئيسية</a>
         <a href="about.html">عن الجمعية</a>
@@ -121,7 +127,48 @@
         <a href="eligibility.html">حاسبة الاستحقاق</a>
         <a href="contact.html">تواصل معنا</a>
       </div>
+
+      <div class="footer-social" aria-label="قنوات التواصل">
+        <a href="contact.html" title="الموقع والعنوان">📍</a>
+        <a href="contact.html" title="الهاتف">📞</a>
+        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
+      </div>
+
+      <div class="footer-rights">
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
     </div>
   </footer>
+
+  <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+
+    const quickSearch = document.getElementById('quickNavSearch');
+    const quickBtn = document.getElementById('quickNavBtn');
+    function goQuickSearch() {
+      const q = (quickSearch.value || '').trim();
+      if (!q) return;
+      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
+      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
+      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
+      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
+      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
+      else location.href = 'services.html';
+    }
+    if (quickBtn && quickSearch) {
+      quickBtn.addEventListener('click', goQuickSearch);
+      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
+    }
+  </script>
 </body>
 </html>

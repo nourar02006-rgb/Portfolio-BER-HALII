@@ -10,93 +10,152 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="site-header"></header><header class="site-header">
-  <div class="container header-inner">
-    <a href="index.html" class="brand">
-      <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
-      <div class="brand-text-group">
-        <span class="brand-title">دليل المستفيد | وادي حلي</span>
-        <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
-      </div>
-    </a>
-    <nav class="main-nav" aria-label="القائمة الرئيسية">
-      <a href="index.html">الرئيسية</a>
-      <a href="about.html" class="active">عن الجمعية</a>
-      <a href="services.html">الخدمات والبرامج</a>
-      <a href="beneficiaries.html">الفئات المستفيدة</a>
-      <a href="documents.html">المستندات</a>
-      <a href="eligibility.html">حاسبة الاستحقاق</a>
-      <a href="faq.html">الأسئلة الشائعة</a>
-      <a href="contact.html">تواصل معنا</a>
-    </nav>
-  </div>
-</header>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
+        <div class="brand-text-group">
+          <span class="brand-title">دليل المستفيد</span>
+          <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
+        </div>
+      </a>
 
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+
+      <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-search-box">
+          <input type="text" id="quickNavSearch" placeholder="ابحث عن خدمة أو مستند..." />
+          <button type="button" id="quickNavBtn" aria-label="بحث">🔍</button>
+        </div>
+
+        <nav class="main-nav" aria-label="القائمة الرئيسية">
+          <a href="index.html">الرئيسية</a>
+          <a href="about.html">عن الجمعية</a>
+          <a href="services.html">الخدمات والبرامج</a>
+          <a href="beneficiaries.html">الفئات المستفيدة</a>
+          <a href="documents.html" class="active">المستندات</a>
+          <a href="eligibility.html">حاسبة الاستحقاق</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </nav>
+      </div>
+    </div>
+  </header>
 
   <main>
-    <section class="hero" style="padding-block: 2.75rem;">
-      <div class="container" style="display: block; text-align: center; max-width: 780px;">
+    <section class="hero" style="padding-block: 2.5rem;">
+      <div class="container" style="display: block;">
         <span class="hero-badge">متطلبات التسجيل</span>
-        <h1>المستندات المطلوبة لفتح ملف مستفيد</h1>
-        <p>يرجى تجهيز الوثائق الرسمية التالية بصيغة PDF واضحة قبل البدء في تقديم الطلب أو تحديث البيانات.</p>
+        <h1>المستندات والوثائق المطلوبة</h1>
+        <p style="margin-bottom: 0;">يرجى تجهيز الوثائق التالية واضحة وسارية المفعول عند التقدم بطلب الاستفادة من خدمات الجمعية.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="grid-3-fixed">
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M14 10h4M14 14h4"/></svg>
+        <div class="pillars-grid">
+          <div class="pillar-box">
+            <div class="card-icon">🪪</div>
+            <div>
+              <h4>الهوية الوطنية وسجل الأسرة</h4>
+              <p>صورة واضحة من الهوية الوطنية لمقدم الطلب وسجل الأسرة (كرت العائلة) لإثبات التابعين.</p>
             </div>
-            <h3>الهوية الوطنية وسجل الأسرة</h3>
-            <p>صورة واضحة وسارية المفعول لبطاقة الهوية الوطنية لرب الأسرة وكرت العائلة لإثبات التابعين.</p>
-          </article>
+          </div>
 
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <div class="pillar-box">
+            <div class="card-icon">💰</div>
+            <div>
+              <h4>إثبات الدخل الشهري</h4>
+              <p>تعريف بالراتب أو مشهد من التأمينات الاجتماعية أو الضمان الاجتماعي يوضح إجمالي الدخل الشهري.</p>
             </div>
-            <h3>إثبات السكن في وادي حلي</h3>
-            <p>عقد إيجار إلكتروني موثق عبر منصة إيجار أو صك ملكية يثبت الإقامة داخل نطاق خدمات الجمعية.</p>
-          </article>
+          </div>
 
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+          <div class="pillar-box">
+            <div class="card-icon">🏠</div>
+            <div>
+              <h4>إثبات السكن</h4>
+              <p>عقد إيجار إلكتروني موثق من منصة إيجار أو صك ملكية المنزل أو فاتورة كهرباء حديثة.</p>
             </div>
-            <h3>شهادة الآيبان البنكي</h3>
-            <p>خطاب رسمي مختوم من البنك برقم الحساب الدولي (IBAN) باسم مقدم الطلب الأساسي.</p>
-          </article>
+          </div>
 
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <div class="pillar-box">
+            <div class="card-icon">🏦</div>
+            <div>
+              <h4>شهادة الآيبان البنكي</h4>
+              <p>خطاب مصدق من البنك برقم الحساب الدولي (IBAN) باسم مقدم الطلب لإيداع المساعدات المالية.</p>
             </div>
-            <h3>تعريف بالراتب أو الدخل الشهري</h3>
-            <p>مشهد راتب حديث أو برنت من المؤسسة العامة للتأمينات الاجتماعية والضمان الاجتماعي المطور.</p>
-          </article>
+          </div>
 
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          <div class="pillar-box">
+            <div class="card-icon">📄</div>
+            <div>
+              <h4>صك حصر الورثة أو الطلاق (إن وجد)</h4>
+              <p>صك حصر الورثة للأيتام والأرامل، أو صك الطلاق وإثبات الإعالة للمطلقات.</p>
             </div>
-            <h3>صك الإعالة أو الولاية</h3>
-            <p>إرفاق صك حصر الورثة وصك الولاية أو الإعالة الصادر من المحكمة المختصة في حال وجود أيتام.</p>
-          </article>
+          </div>
 
-          <article class="doc-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          <div class="pillar-box">
+            <div class="card-icon">🏥</div>
+            <div>
+              <h4>التقارير الطبية المعتمدة (إن وجدت)</h4>
+              <p>تقرير طبي حديث من مستشفى حكومي في حال وجود مرض مزمن أو إعاقة تعيق عن العمل.</p>
             </div>
-            <h3>التقارير الطبية المعتمدة</h3>
-            <p>تقرير طبي حديث من مستشفى حكومي يوضح الحالة الصحية في حال التقديم على المساعدات العلاجية.</p>
-          </article>
+          </div>
         </div>
       </div>
     </section>
   </main>
-<footer class="site-footer"></footer>
-  <script src="script.js"></script>
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-links-inline">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن الجمعية</a>
+        <a href="services.html">الخدمات</a>
+        <a href="eligibility.html">حاسبة الاستحقاق</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+
+      <div class="footer-social" aria-label="قنوات التواصل">
+        <a href="contact.html" title="الموقع والعنوان">📍</a>
+        <a href="contact.html" title="الهاتف">📞</a>
+        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
+      </div>
+
+      <div class="footer-rights">
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="العودة للأعلى">↑</button>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    if (menuToggle && mobileDrawer) {
+      menuToggle.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('open');
+        menuToggle.textContent = mobileDrawer.classList.contains('open') ? '✕' : '☰';
+      });
+    }
+
+    const quickSearch = document.getElementById('quickNavSearch');
+    const quickBtn = document.getElementById('quickNavBtn');
+    function goQuickSearch() {
+      const q = (quickSearch.value || '').trim();
+      if (!q) return;
+      if (q.includes('حاسبة')  q.includes('استحقاق')  q.includes('أهلية')) location.href = 'eligibility.html';
+      else if (q.includes('مستند')  q.includes('وثائق')  q.includes('أوراق')) location.href = 'documents.html';
+      else if (q.includes('فئات')  q.includes('أيتام')  q.includes('أرامل')) location.href = 'beneficiaries.html';
+      else if (q.includes('سؤال') || q.includes('أسئلة')) location.href = 'faq.html';
+      else if (q.includes('تواصل')  q.includes('موقع')  q.includes('رقم')) location.href = 'contact.html';
+      else location.href = 'services.html';
+    }
+    if (quickBtn && quickSearch) {
+      quickBtn.addEventListener('click', goQuickSearch);
+      quickSearch.addEventListener('keydown', (e) => { if (e.key === 'Enter') goQuickSearch(); });
+    }
+  </script>
 </body>
 </html>
