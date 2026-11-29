@@ -10,17 +10,15 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- الهيدر والقائمة -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
-        <img src="images/hero-services.jpg" alt="شعار جمعية البر بوادي حلي" class="brand-logo" />
+        <img src="hero-services.jpg" alt="شعار الجمعية" class="brand-logo" />
         <div class="brand-text-group">
           <span class="brand-title">دليل المستفيد | وادي حلي</span>
           <span class="brand-subtitle">جمعية البر الأهلية بوادي حلي</span>
         </div>
       </a>
-
       <nav class="main-nav" aria-label="القائمة الرئيسية">
         <a href="index.html" class="active">الرئيسية</a>
         <a href="about.html">عن الجمعية</a>
@@ -31,152 +29,111 @@
         <a href="faq.html">الأسئلة الشائعة</a>
         <a href="contact.html">تواصل معنا</a>
       </nav>
-
-      <div class="header-search">
-        <input type="search" id="globalSearch" placeholder="ابحث في الدليل..." aria-label="البحث في الدليل" />
-      </div>
     </div>
   </header>
 
-  <!-- الشريط المتحرك لإضافة الحيوية -->
-  <div class="ticker-bar" aria-label="أحدث التنبيهات">
+  <div class="ticker-bar">
     <div class="container ticker-wrapper">
       <span class="ticker-label">تنبيهات الدليل</span>
       <div class="ticker-track">
         <div class="ticker-content">
           <span>• تحديث بوابة استقبال طلبات الأسر المستحقة للعام الحالي</span>
-          <span>• يمكنك التحقق من أهليتك المبدئية عبر صفحة حاسبة الاستحقاق المستقلة</span>
-          <span>• يرجى التأكد من إرفاق السجل الأسري وإثبات السكن بصيغة PDF واضحة</span>
-          <span>• فريق خدمة المستفيدين متواجد للرد على استفساراتكم طوال أيام الأسبوع</span>
+          <span>• يمكنك التحقق من أهليتك المبدئية عبر حاسبة الاستحقاق</span>
+          <span>• يرجى التأكد من إرفاق السجل الأسري وإثبات السكن بصيغة واضحة</span>
         </div>
       </div>
     </div>
   </div>
 
   <main>
-    <!-- القسم الرئيسي (Hero) -->
     <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-content">
-          <span class="hero-badge">جمعية البر الأهلية بوادي حلي</span>
-          <h1>دليل المستفيد من خدمات <span>جمعية البر الأهلية بوادي حلي</span></h1>
-          <p>
-            منصة إلكترونية متكاملة لتعريف المستفيدين بالبرامج والخدمات المعتمدة، والتحقق المبدئي من الاستحقاق، وتوضيح المستندات المطلوبة والرد على الاستفسارات مباشرة.
-          </p>
+        <div>
+          <span class="hero-badge">بوابة الخدمات الإلكترونية</span>
+          <h1>دليل المستفيد الشامل لخدمات <span>جمعية البر الأهلية بوادي حلي</span></h1>
+          <p>منصة تعريفية متكاملة تساعد الأسر المستحقة والأيتام وكبار السن على معرفة البرامج المتاحة، وشروط الاستحقاق، والمستندات المطلوبة بكل وضوح ويسر.</p>
           <div class="hero-buttons">
-            <a href="eligibility.html" class="btn btn-primary">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="10" y2="14"/><line x1="14" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
-              <span>حاسبة الاستحقاق</span>
-            </a>
-            <a href="services.html" class="btn btn-secondary">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              <span>استعراض الخدمات والبرامج</span>
-            </a>
+            <a href="eligibility.html" class="btn btn-primary">تحقق من أهليتك الآن</a>
+            <a href="services.html" class="btn btn-secondary">استعرض البرامج والخدمات</a>
           </div>
         </div>
-
         <div class="hero-image">
-          <img src="images/hero-services.jpg" alt="شعار جمعية البر الخيرية بوادي حلي" />
+          <img src="hero-services.jpg" alt="خدمات جمعية البر الأهلية بوادي حلي" />
         </div>
       </div>
     </section>
 
-    <!-- أبرز الخدمات والبرامج -->
     <section class="section">
       <div class="container">
         <div class="section-title">
-<span class="badge">مسارات الدعم</span>
-          <h2>أهم الخدمات المقدمة</h2>
-          <p>نقدم باقة من البرامج الرعوية والتنموية الموجهة للأسر المستحقة في نطاق وادي حلي.</p>
+          <h2>أبرز البرامج والمساعدات</h2>
+          <p>نعمل على تقديم رعاية تنموية واجتماعية مستدامة تلبي احتياجات الأسر في وادي حلي</p>
         </div>
 
-        <div class="services-grid">
-          <article class="service-card">
-            <img src="images/financial-aid.jpg" alt="المساعدات المالية" />
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
-            </div>
-            <h3>المساعدات المالية</h3>
-            <p>دعم نقدي دوري وطارئ للأسر الأشد حاجة لتغطية الالتزامات المعيشية الأساسية.</p>
+        <div class="grid-3-fixed">
+          <div class="service-card">
+            <img src="financial-aid.jpg" alt="المساعدات المالية" />
+            <h3>المساعدات المالية الدورية</h3>
+            <p>دعم مالي منتظم للأسر الأشد حاجة، والأرامل، والمطلقات، وكبار السن وفق ضوابط الاستحقاق المعتمدة.</p>
             <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
-          </article>
+          </div>
 
-          <article class="service-card">
-            <img src="images/food-baskets.jpg" alt="السلال الغذائية" />
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
-            </div>
-            <h3>السلال الغذائية</h3>
-            <p>تأمين السلال التموينية الشهرية والموسمية المتكاملة للأسر المسجلة في الجمعية.</p>
+          <div class="service-card">
+            <img src="food-baskets.jpg" alt="السلال الغذائية" />
+            <h3>السلال الغذائية والتموين</h3>
+            <p>توفير الاحتياجات الغذائية الأساسية للأسر المستفيدة على مدار العام وفي المواسم المباركة.</p>
             <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
-          </article>
+          </div>
 
-          <article class="service-card">
-            <img src="images/students-support.jpg" alt="دعم الطلاب" />
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </div>
-            <h3>دعم وتأهيل الطلاب</h3>
-            <p>توفير الحقائب المدرسية والمستلزمات التعليمية لتحفيز أبناء الأسر المستفيدة.</p>
+          <div class="service-card">
+            <img src="students-support.jpg" alt="رعاية الطلاب" />
+            <h3>حقيبة الطالب والرعاية التعليمية</h3>
+            <p>دعم الطلاب والطالبات من أبناء الأسر المستفيدة بالمستلزمات الدراسية لضمان استمرار مسيرتهم التعليمية.</p>
             <a href="services.html" class="card-link">التفاصيل والشروط ←</a>
-          </article>
-        </div>
+          </div>
+</div>
       </div>
     </section>
 
-    <!-- الوصول السريع لأقسام الدليل بالأيقونات -->
     <section class="section section-soft">
       <div class="container">
         <div class="section-title">
-          <span class="badge">تصفح الدليل</span>
-          <h2>أقسام دليل المستفيد</h2>
-          <p>انتقل مباشرة إلى القسم المطلوب لمعرفة الشروط والوثائق وإجراءات التقديم.</p>
+          <h2>خطوات الاستفادة من خدمات الجمعية</h2>
+          <p>تعرف على رحلة المستفيد من التحقق المبدئي وحتى اعتماد الملف</p>
         </div>
 
-        <div class="quick-links-grid">
-          <a href="beneficiaries.html" class="quick-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div class="pillars-grid">
+          <div class="pillar-box">
+            <div class="card-icon">١</div>
+            <div>
+              <h4>التحقق من الاستحقاق المبدئي</h4>
+              <p>استخدم حاسبة الاستحقاق لمعرفة مدى انطباق الشروط الأساسية على وضع الأسرة.</p>
             </div>
-            <h3>الفئات المستفيدة</h3>
-            <p>تعرف على الفئات المشمولة بخدمات الجمعية ومعايير الأولوية.</p>
-          </a>
-
-          <a href="documents.html" class="quick-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            </div>
-            <h3>المستندات المطلوبة</h3>
-            <p>قائمة الوثائق الرسمية اللازمة لفتح ملف جديد أو تحديث البيانات.</p>
-          </a>
-
-          <a href="eligibility.html" class="quick-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
-            </div>
-            <h3>حاسبة الاستحقاق</h3>
-            <p>أداة تفاعلية مستقلة للتحقق المبدئي من مدى انطباق شروط الدعم.</p>
-          </a>
-<a href="faq.html" class="quick-card">
-            <div class="card-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-            </div>
-            <h3>الأسئلة الشائعة</h3>
-            <p>إجابات واضحة على أبرز الاستفسارات حول التقديم ومتابعة الطلبات.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- دعوة للتواصل فقط (بدون مساهمة) -->
-    <section class="section">
-      <div class="container">
-        <div class="contact-cta-banner">
-          <div>
-            <h2>هل لديك استفسار حول الخدمات أو إجراءات التسجيل؟</h2>
-            <p>فريق خدمة المستفيدين في جمعية البر الأهلية بوادي حلي يسعد بالرد على جميع استفساراتكم وملاحظاتكم.</p>
           </div>
-          <a href="contact.html" class="btn btn-primary">تواصل معنا الآن</a>
+
+          <div class="pillar-box">
+            <div class="card-icon">٢</div>
+            <div>
+              <h4>تجهيز المستندات المطلوبة</h4>
+              <p>راجع قائمة الوثائق الرسمية مثل الهوية الوطنية، سجل الأسرة، وإثبات السكن والدخل.</p>
+            </div>
+          </div>
+
+          <div class="pillar-box">
+            <div class="card-icon">٣</div>
+            <div>
+              <h4>تقديم الطلب للجمعية</h4>
+              <p>مراجعة مقر الجمعية بوادي حلي أو القنوات الرسمية المعتمدة لتسليم الملف.</p>
+            </div>
+          </div>
+
+          <div class="pillar-box">
+            <div class="card-icon">٤</div>
+            <div>
+              <h4>الدراسة والبحث الميداني</h4>
+              <p>تقوم لجنة البحث بدراسة الحالة واعتماد الاستحقاق النهائي وإشعار المستفيد.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -184,15 +141,18 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>جميع الحقوق محفوظة © جمعية البر الأهلية بوادي حلي المطور نوره احمد ضمن مشروع التدريب التعاوني</p>
+      <div class="footer-rights">
+        <p>جميع الحقوق محفوظة © جمعية البر الأهلية بوادي حلي</p>
+        <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد ضمن مشروع التدريب التعاوني</strong></p>
+      </div>
       <div class="footer-links-inline">
+        <a href="index.html">الرئيسية</a>
         <a href="about.html">عن الجمعية</a>
         <a href="services.html">الخدمات</a>
+        <a href="eligibility.html">حاسبة الاستحقاق</a>
         <a href="contact.html">تواصل معنا</a>
       </div>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
