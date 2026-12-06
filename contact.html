@@ -10,6 +10,18 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="ticker-bar">
+    <div class="container ticker-wrapper">
+      <span class="ticker-label">قنوات التواصل</span>
+      <div class="ticker-track">
+        <div class="ticker-content">
+          <span>• ساعات العمل: الأحد والاثنين (فترتان: 8 ص - 12 م و 5 م - 9 م) | الثلاثاء إلى الخميس (7 ص - 3 م)</span>
+          <span>• للتواصل المباشر: 050 081 1262 | البريد الإلكتروني: brhaly2015@gmail.com</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
@@ -23,12 +35,18 @@
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
 
       <div class="mobile-drawer" id="mobileDrawer">
+        <div class="search-wrapper">
+          <input type="text" id="siteSearchInput" placeholder="ابحث عن فئة أو مستند..." autocomplete="off" />
+          <span class="search-icon">🔍</span>
+          <div class="search-results-dropdown" id="siteSearchResults"></div>
+        </div>
+
         <nav class="main-nav" aria-label="القائمة الرئيسية">
           <a href="index.html">الرئيسية</a>
           <a href="about.html">عن الجمعية</a>
           <a href="services.html">الخدمات والبرامج</a>
           <a href="beneficiaries.html">الفئات المستفيدة</a>
-          <a href="documents.html">المستندات</a>
+          <a href="documents.html">المستندات واللائحة</a>
           <a href="eligibility.html">حاسبة الاستحقاق</a>
           <a href="faq.html">الأسئلة الشائعة</a>
           <a href="contact.html" class="active">تواصل معنا</a>
@@ -40,9 +58,9 @@
   <main>
     <section class="hero" style="padding-block: 2.5rem;">
       <div class="container" style="display: block;">
-        <span class="hero-badge">قنوات الاتصال</span>
+        <span class="hero-badge">الرد على الاستفسارات</span>
         <h1>تواصل مع جمعية البر الأهلية بوادي حلي</h1>
-        <p style="margin-bottom: 0;">نسعد بخدمتكم والإجابة عن استفسارات المستفيدين خلال أوقات الدوام الرسمي.</p>
+        <p style="margin-bottom: 0;">تم ربط جميع استفسارات المستفيدين بقنوات الاتصال المباشرة والبريد وحسابات التواصل الرسمية لخدمتكم بكل يسر.</p>
       </div>
     </section>
 
@@ -50,34 +68,49 @@
       <div class="container">
         <div class="pillars-grid">
           <div class="pillar-box">
-            <div class="card-icon">📍</div>
-            <div>
-              <h4>مقر الجمعية</h4>
-              <p>المملكة العربية السعودية - منطقة مكة المكرمة - محافظة القنفذة - مركز وادي حلي.</p>
-            </div>
-          </div>
-
-          <div class="pillar-box">
             <div class="card-icon">🕒</div>
             <div>
-              <h4>ساعات العمل</h4>
-              <p>من الأحد إلى الخميس: من الساعة 8:00 صباحاً حتى الساعة 2:00 ظهراً.</p>
+              <h4>ساعات العمل الرسمية</h4>
+              <ul class="card-list" style="margin-top:0.4rem;">
+                <li><strong>الأحد والاثنين (على فترتين):</strong><br />الفترة الأولى: 8:00 صباحاً – 12:00 ظهراً<br />الفترة الثانية: 5:00 عصراً – 9:00 مساءً</li>
+                <li><strong>من الثلاثاء إلى الخميس (فترة واحدة):</strong><br />من 7:00 صباحاً – 3:00 عصراً</li>
+              </ul>
             </div>
           </div>
 
           <div class="pillar-box">
             <div class="card-icon">📞</div>
             <div>
-              <h4>قسم البحث الاجتماعي وخدمة المستفيدين</h4>
-              <p>يمكن مراجعة مكتب استقبال المستفيدين بمقر الجمعية لتقديم الملفات وتحديث البيانات.</p>
+              <h4>رقم الاتصال المباشر والبريد الإلكتروني</h4>
+              <p>للاستفسار الفوري عن حالة الطلب أو المستندات أو البرامج، تواصل معنا مباشرة:</p>
+              <div style="display:flex;gap:0.65rem;flex-wrap:wrap;margin-top:0.85rem;">
+                <a href="tel:+966500811262" class="btn btn-primary direct-phone-link" data-show-number="true" dir="ltr">📞 050 081 1262</a>
+                <a href="https://wa.me/966500811262" target="_blank" rel="noopener" class="btn btn-whatsapp direct-whatsapp-link">💬 واتساب المستفيدين</a>
+                <a href="mailto:brhaly2015@gmail.com" class="btn btn-secondary direct-email-link" data-show-email="true">✉️ brhaly2015@gmail.com</a>
+              </div>
             </div>
           </div>
 
           <div class="pillar-box">
-            <div class="card-icon">📋</div>
+            <div class="card-icon">🌐</div>
             <div>
-              <h4>تجهيز الملف قبل الزيارة</h4>
-              <p>ننصح بالتحقق من <a href="eligibility.html" style="color:var(--blue);font-weight:700;">حاسبة الاستحقاق</a> وتجهيز <a href="documents.html" style="color:var(--green);font-weight:700;">المستندات المطلوبة</a> لتسريع الإجراء.</p>
+              <h4>حساباتنا الرسمية في منصات التواصل</h4>
+              <p>تابع أخبار الجمعية وأرسل استفساراتك عبر حساباتنا الرسمية المعتمدة:</p>
+              <div style="display:flex;gap:0.55rem;flex-wrap:wrap;margin-top:0.85rem;">
+                <a href="https://x.com/brhaly1423?s=11" target="_blank" rel="noopener" class="btn btn-secondary twitter-official-link" style="padding:0.55rem 1rem;font-size:0.86rem;">𝕏 تويتر (X)</a>
+                <a href="https://www.instagram.com/brhaly1423?hvrq=aGI3aDdla3RyazZs" target="_blank" rel="noopener" class="btn btn-secondary instagram-official-link" style="padding:0.55rem 1rem;font-size:0.86rem;">📸 انستقرام</a>
+                <a href="https://snapchat.com/t/ncVHIed9" target="_blank" rel="noopener" class="btn btn-secondary snapchat-official-link" style="padding:0.55rem 1rem;font-size:0.86rem;">👻 سناب شات</a>
+                <a href="https://www.tiktok.com/@brhaly1423?_r=1&_t=ZS-9BnvJnAv7Wp" target="_blank" rel="noopener" class="btn btn-secondary tiktok-official-link" style="padding:0.55rem 1rem;font-size:0.86rem;">🎵 تيك توك</a>
+                <a href="https://www.facebook.com/brhaly2015/" target="_blank" rel="noopener" class="btn btn-secondary facebook-official-link" style="padding:0.55rem 1rem;font-size:0.86rem;">📘 فيسبوك</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillar-box">
+            <div class="card-icon">📍</div>
+            <div>
+              <h4>مقر الجمعية</h4>
+              <p>المملكة العربية السعودية - منطقة مكة المكرمة - محافظة القنفذة - مركز وادي حلي.</p>
             </div>
           </div>
         </div>
@@ -91,18 +124,43 @@
         <a href="index.html">الرئيسية</a>
         <a href="about.html">عن الجمعية</a>
         <a href="services.html">الخدمات</a>
+        <a href="documents.html">المستندات واللائحة</a>
         <a href="eligibility.html">حاسبة الاستحقاق</a>
         <a href="contact.html">تواصل معنا</a>
       </div>
 
-      <div class="footer-social" aria-label="قنوات التواصل">
-        <a href="contact.html" title="الموقع والعنوان">📍</a>
-        <a href="contact.html" title="الهاتف">📞</a>
-        <a href="contact.html" title="البريد الإلكتروني">✉️</a>
+      <div style="display:flex;gap:0.75rem;flex-wrap:wrap;justify-content:center;">
+        <a href="tel:+966500811262" class="btn btn-primary direct-phone-link" data-show-number="true" dir="ltr" style="padding:0.5rem 1.1rem;font-size:0.86rem;">📞 050 081 1262</a>
+        <a href="https://wa.me/966500811262" target="_blank" rel="noopener" class="btn btn-whatsapp direct-whatsapp-link" style="padding:0.5rem 1.1rem;font-size:0.86rem;">💬 واتساب المستفيدين</a>
+        <a href="mailto:brhaly2015@gmail.com" class="btn btn-secondary direct-email-link" data-show-email="true" style="padding:0.5rem 1.1rem;font-size:0.86rem;">✉️ brhaly2015@gmail.com</a>
+      </div>
+
+      <div class="footer-social" aria-label="حسابات التواصل الاجتماعي">
+        <a href="tel:+966500811262" class="direct-phone-link" title="اتصال مباشر" aria-label="اتصال مباشر">
+          <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        </a>
+        <a href="https://x.com/brhaly1423?s=11" target="_blank" rel="noopener" title="تويتر (X)" aria-label="تويتر" class="twitter-official-link">
+          <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/brhaly1423?hvrq=aGI3aDdla3RyazZs" target="_blank" rel="noopener" title="انستقرام" aria-label="انستقرام" class="instagram-official-link">
+          <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/brhaly2015/" target="_blank" rel="noopener" title="فيسبوك" aria-label="فيسبوك" class="facebook-official-link">
+          <svg viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+        </a>
+        <a href="https://snapchat.com/t/ncVHIed9" target="_blank" rel="noopener" title="سناب شات" aria-label="سناب شات" class="snapchat-official-link">
+          <svg viewBox="0 0 24 24"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@brhaly1423?_r=1&_t=ZS-9BnvJnAv7Wp" target="_blank" rel="noopener" title="تيك توك" aria-label="تيك توك" class="tiktok-official-link">
+          <svg viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+        </a>
+        <a href="mailto:brhaly2015@gmail.com" class="direct-email-link" title="البريد الإلكتروني" aria-label="البريد الإلكتروني">
+          <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        </a>
       </div>
 
       <div class="footer-rights">
-<p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
+        <p>© 2026 دليل المستفيد - جمعية البر الأهلية بوادي حلي. جميع الحقوق محفوظة.</p>
         <p class="developer-credit">تصميم وتطوير: <strong>نوره احمد</strong></p>
       </div>
     </div>
